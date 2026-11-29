@@ -1,0 +1,12 @@
+PID   até  30 graus         7.6 us/decisão   ####...............
+LQR   até  30 graus         4.5 us/decisão   ####...............
+MPC   até 180 graus     71883.5 us/decisão   ###################
+PPO   até 180 graus        43.5 us/decisão   ###################
+
+robustez a partir de 15 graus:
+PID   haste +50%: ok   atraso 20 ms: ok
+LQR   haste +50%: ok   atraso 20 ms: ok
+MPC   haste +50%: ok   atraso 20 ms: ok
+PPO   haste +50%: ok   atraso 20 ms: ok
+
+período de controle: 10 ms = 10000 us

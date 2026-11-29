@@ -1,0 +1,7 @@
+resultados-*.json
+!resultados-macos-amostra.json
+ppo_retreinado.pt
+__pycache__/
+*.py[cod]
+.venv/
+!resultados-macos-grade-classicos-ppo.json

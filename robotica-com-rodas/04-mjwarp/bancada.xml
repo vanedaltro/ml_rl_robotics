@@ -1,0 +1,12 @@
+<mujoco model="bancada de paridade">
+  <option timestep="0.002" gravity="0 0 -9.81" integrator="Euler"/>
+  <worldbody>
+    <body name="cursor" pos="0 0 0.3">
+      <joint name="trilho" type="slide" axis="1 0 0" damping="0.2"/>
+      <geom type="sphere" size="0.06" mass="1"/>
+    </body>
+  </worldbody>
+  <actuator>
+    <motor joint="trilho" ctrllimited="true" ctrlrange="-1 1"/>
+  </actuator>
+</mujoco>

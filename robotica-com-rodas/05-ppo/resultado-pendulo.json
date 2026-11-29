@@ -1,0 +1,37 @@
+{
+  "env": "InvertedPendulum-v5",
+  "seed": 42,
+  "eval_seeds": [
+    100042,
+    100043,
+    100044,
+    100045,
+    100046,
+    100047,
+    100048,
+    100049,
+    100050,
+    100051
+  ],
+  "horizon": 500,
+  "interacoes": 46080,
+  "aleatorio": {
+    "retorno": 4.7,
+    "retorno_std": 2.368543856465402,
+    "duracao": 5.7,
+    "terminais": 10,
+    "truncados": 0
+  },
+  "ppo": {
+    "retorno": 187.3,
+    "retorno_std": 9.726767191621274,
+    "duracao": 188.3,
+    "terminais": 10,
+    "truncados": 0
+  },
+  "ultima_atualizacao": {
+    "kl_aprox": 0.0024529284079714366,
+    "clipfrac": 0.030598958333333332,
+    "value_mse": 116.07379627227783
+  }
+}

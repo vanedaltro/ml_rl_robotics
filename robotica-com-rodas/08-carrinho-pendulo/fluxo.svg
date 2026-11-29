@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="380" viewBox="0 0 1000 380" role="img" aria-labelledby="titulo descricao">
+<title id="titulo">Carrinho-pêndulo: quatro controladores, uma planta MuJoCo</title>
+<desc id="descricao">PID, LQR, MPPI ou PPO leem o estado e devolvem força de até 15 newtons. A força fica constante durante cinco subpassos de dois milissegundos. O próximo comando tem uma janela de dez milissegundos.</desc>
+<rect width="1000" height="380" fill="#10222c" rx="22"/>
+<g font-family="system-ui,sans-serif">
+<text x="45" y="53" fill="#72e6c4" font-size="18" font-weight="700">ROBÓTICA COM RODAS · EPISÓDIO 8</text>
+<text x="45" y="105" fill="#fff3d9" font-size="35" font-weight="750">Quatro decisões. A mesma física.</text>
+<g fill="#203b4a"><rect x="42" y="152" width="260" height="100" rx="15"/><rect x="369" y="152" width="260" height="100" rx="15"/><rect x="696" y="152" width="260" height="100" rx="15"/></g>
+<g text-anchor="middle">
+<g fill="#72e6c4" font-weight="700" font-size="21"><text x="172" y="189">ESTADO</text><text x="499" y="189">CONTROLE</text><text x="826" y="189">FÍSICA MUJOCO</text></g>
+<g fill="#fff3d9" font-size="16"><text x="172" y="224">Posição, ângulo, velocidades</text><text x="499" y="224">PID · LQR · MPPI · PPO</text><text x="826" y="224">Força mantida por 5 × 2 ms</text></g>
+<g fill="#ffd082" font-size="30"><text x="335" y="214">→</text><text x="662" y="214">→</text></g>
+</g>
+<path d="M826 270 V298 H172 V270 M165 278 L172 270 L179 278" fill="none" stroke="#72e6c4" stroke-width="2"/>
+<text x="500" y="337" text-anchor="middle" fill="#fff3d9" font-size="19">±15 N · nova decisão a cada 10 ms · medir atraso, não só retorno</text>
+</g></svg>

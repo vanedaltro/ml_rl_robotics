@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="350" viewBox="0 0 1000 350" role="img" aria-labelledby="tit des">
+ <title id="tit">PPO: coletar, calcular vantagem, otimizar</title><desc id="des">O ator coleta ações e log-probabilidades antigas; o crítico fornece valores para GAE; o otimizador usa o objetivo com clipping para atualizar o modelo e voltar à coleta.</desc>
+ <rect width="1000" height="350" rx="25" fill="#112332"/>
+ <g font-family="system-ui,sans-serif">
+ <text x="42" y="64" fill="#9cecc8" font-size="28" font-weight="700">PPO: DO SIMULADOR AO GRADIENTE</text>
+ <g fill="#26445c"><rect x="43" y="115" width="249" height="115" rx="13"/><rect x="375" y="115" width="249" height="115" rx="13"/><rect x="707" y="115" width="249" height="115" rx="13"/></g>
+ <g text-anchor="middle" fill="#f1f5f9" font-size="24" font-weight="700"><text x="167" y="159">COLETAR</text><text x="499" y="159">ESTIMAR</text><text x="831" y="159">ATUALIZAR</text></g>
+ <g text-anchor="middle" fill="#9cecc8" font-size="18"><text x="167" y="195">ações e logp antiga</text><text x="499" y="195">vantagem com GAE</text><text x="831" y="195">objetivo com clipping</text></g>
+ <g fill="#f1f5f9" font-size="35"><text x="318" y="183">→</text><text x="650" y="183">→</text></g>
+ <text x="500" y="299" text-anchor="middle" fill="#9cecc8" font-size="21">Atualizou a rede? Colete outro lote com a nova política.</text>
+ </g>
+</svg>

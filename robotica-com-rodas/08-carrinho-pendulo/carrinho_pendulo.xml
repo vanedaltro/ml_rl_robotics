@@ -1,0 +1,57 @@
+<!-- Extra: pêndulo invertido sobre um carrinho (cart-pole). Unidades SI; ângulos em graus no XML. -->
+<mujoco model="carrinho_pendulo">
+  <compiler angle="degree" autolimits="true"/>
+  <option timestep="0.002" integrator="implicitfast"/>
+
+  <default>
+    <joint damping="0.01"/>
+    <geom contype="0" conaffinity="0" rgba="0.15 0.28 0.66 1"/>
+  </default>
+
+  <visual>
+    <headlight ambient="0.35 0.35 0.35" diffuse="0.4 0.4 0.4"/>
+    <global offwidth="1280" offheight="720"/>
+  </visual>
+
+  <asset>
+    <texture type="skybox" builtin="gradient" rgb1="0.96 0.95 0.92" rgb2="0.8 0.84 0.9" width="256" height="256"/>
+    <texture name="grade" type="2d" builtin="checker" rgb1="0.88 0.87 0.83" rgb2="0.76 0.76 0.73" width="512" height="512"/>
+    <material name="chao" texture="grade" texrepeat="10 10"/>
+  </asset>
+
+  <worldbody>
+    <light pos="0 -2 3" dir="0 0.5 -1" directional="true"/>
+    <geom name="chao" type="plane" pos="0 0 -0.12" size="4 2 0.1" material="chao"/>
+    <!-- Trilho: o carrinho anda de -2 m a +2 m -->
+    <geom name="trilho" type="capsule" fromto="-2.2 0 0 2.2 0 0" size="0.012" rgba="0.12 0.14 0.16 1"/>
+    <geom name="batente_e" type="box" pos="-2.2 0 0" size="0.02 0.05 0.06" rgba="0.9 0.4 0.29 1"/>
+    <geom name="batente_d" type="box" pos="2.2 0 0" size="0.02 0.05 0.06" rgba="0.9 0.4 0.29 1"/>
+
+    <body name="carrinho" pos="0 0 0">
+      <joint name="trilho" type="slide" axis="1 0 0" range="-2 2" damping="0.1"/>
+      <geom name="carrinho" type="box" size="0.12 0.08 0.04" mass="1.0"/>
+      <!-- Haste de 0,6 m e 0,2 kg; ângulo 0 = de pé, positivo = inclinada para +x -->
+      <body name="haste" pos="0 0 0.04">
+        <joint name="dobradica" type="hinge" axis="0 1 0"/>
+        <geom name="haste" type="capsule" fromto="0 0 0 0 0 0.6" size="0.015" mass="0.2" rgba="0.9 0.4 0.29 1"/>
+      </body>
+    </body>
+  </worldbody>
+
+  <actuator>
+    <!-- Força horizontal no carrinho, limitada a ±15 N, como um motor real -->
+    <motor name="forca" joint="trilho" ctrlrange="-15 15"/>
+  </actuator>
+
+  <sensor>
+    <jointpos name="x" joint="trilho"/>
+    <jointpos name="theta" joint="dobradica"/>
+    <jointvel name="x_vel" joint="trilho"/>
+    <jointvel name="theta_vel" joint="dobradica"/>
+  </sensor>
+
+  <keyframe>
+    <key name="de_pe" qpos="0 0"/>
+    <key name="pendurado" qpos="0 3.141592653589793"/>
+  </keyframe>
+</mujoco>

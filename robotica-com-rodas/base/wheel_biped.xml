@@ -1,0 +1,82 @@
+<mujoco model="bipede_com_rodas_didatico">
+  <compiler angle="degree" autolimits="true"/>
+  <option timestep="0.002" integrator="implicitfast"/>
+  <default>
+    <default class="robo">
+      <geom contype="1" conaffinity="0" rgba="0.27 0.65 0.74 1"/>
+      <default class="perna">
+        <geom type="capsule" size="0.022"/>
+        <joint type="hinge" axis="0 1 0" damping="0.2" armature="0.001"/>
+      </default>
+      <default class="roda">
+        <geom type="cylinder" size="0.06 0.025" friction="1.2 0.02 0.001" rgba="0.07 0.1 0.15 1"/>
+        <joint type="hinge" axis="0 1 0" damping="0.02" armature="0.001"/>
+      </default>
+    </default>
+    <default class="servo">
+      <position kp="60" kv="2" forcerange="-20 20"/>
+    </default>
+    <default class="motor_roda">
+      <velocity kv="0.5" ctrlrange="-30 30" forcerange="-4 4"/>
+    </default>
+  </default>
+  <worldbody>
+    <light pos="0 -2 3" dir="0 0.5 -1"/>
+    <geom name="chao" type="plane" size="0 0 0.1" contype="1" conaffinity="1" rgba="0.2 0.25 0.28 1"/>
+    <body name="base" pos="0 0 0.35" childclass="robo">
+      <freejoint name="base_livre"/>
+      <geom name="tronco" type="box" size="0.10 0.14 0.06" mass="4"/>
+      <site name="imu" size="0.011" rgba="0.96 0.55 0.12 1"/>
+      <body name="coxa_e" pos="0 0.115 -0.07">
+        <joint name="quadril_e" class="perna" range="-60 60"/>
+        <geom class="perna" fromto="0 0 0 0 0 -0.11" mass="0.4"/>
+        <body name="canela_e" pos="0 0 -0.11">
+          <joint name="joelho_e" class="perna" range="-80 80"/>
+          <geom class="perna" fromto="0 0 0 0 0 -0.11" mass="0.3"/>
+          <body name="roda_e" pos="0 0 -0.11">
+            <joint name="eixo_e" class="roda" limited="false"/>
+            <geom class="roda" euler="90 0 0" mass="0.5"/>
+          </body>
+        </body>
+      </body>
+      <body name="coxa_d" pos="0 -0.115 -0.07">
+        <joint name="quadril_d" class="perna" range="-60 60"/>
+        <geom class="perna" fromto="0 0 0 0 0 -0.11" mass="0.4"/>
+        <body name="canela_d" pos="0 0 -0.11">
+          <joint name="joelho_d" class="perna" range="-80 80"/>
+          <geom class="perna" fromto="0 0 0 0 0 -0.11" mass="0.3"/>
+          <body name="roda_d" pos="0 0 -0.11">
+            <joint name="eixo_d" class="roda" limited="false"/>
+            <geom class="roda" euler="90 0 0" mass="0.5"/>
+          </body>
+        </body>
+      </body>
+    </body>
+  </worldbody>
+  <actuator>
+    <position name="quadril_e" class="servo" joint="quadril_e" ctrlrange="-0.6 0.6"/>
+    <position name="joelho_e" class="servo" joint="joelho_e" ctrlrange="-1.2 1.2"/>
+    <position name="quadril_d" class="servo" joint="quadril_d" ctrlrange="-0.6 0.6"/>
+    <position name="joelho_d" class="servo" joint="joelho_d" ctrlrange="-1.2 1.2"/>
+    <velocity name="roda_e" class="motor_roda" joint="eixo_e"/>
+    <velocity name="roda_d" class="motor_roda" joint="eixo_d"/>
+  </actuator>
+  <sensor>
+    <framequat name="quat" objtype="site" objname="imu"/>
+    <gyro name="gyro" site="imu"/>
+    <accelerometer name="accel" site="imu"/>
+    <jointpos name="q_quadril_e" joint="quadril_e"/>
+    <jointpos name="q_joelho_e" joint="joelho_e"/>
+    <jointpos name="q_quadril_d" joint="quadril_d"/>
+    <jointpos name="q_joelho_d" joint="joelho_d"/>
+    <jointvel name="v_quadril_e" joint="quadril_e"/>
+    <jointvel name="v_joelho_e" joint="joelho_e"/>
+    <jointvel name="v_quadril_d" joint="quadril_d"/>
+    <jointvel name="v_joelho_d" joint="joelho_d"/>
+    <jointvel name="v_eixo_e" joint="eixo_e"/>
+    <jointvel name="v_eixo_d" joint="eixo_d"/>
+  </sensor>
+  <keyframe>
+    <key name="em_pe" qpos="0 0 0.349 1 0 0 0 0 0 0 0 0 0"/>
+  </keyframe>
+</mujoco>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="350" viewBox="0 0 1000 350" role="img" aria-labelledby="tit des">
+ <title id="tit">Quatro mundos independentes, um modelo</title><desc id="des">O mesmo MJCF define a física, mas cada mundo possui estado, ação e reset próprios. O backend Warp agrupa os estados.</desc>
+ <rect width="1000" height="350" rx="25" fill="#112332"/>
+ <g font-family="system-ui,sans-serif">
+ <text x="42" y="64" fill="#9cecc8" font-size="28" font-weight="700">UM MODELO, QUATRO MUNDOS</text>
+ <text x="42" y="108" fill="#f1f5f9" font-size="21">O MJCF é compartilhado; estado, ação e reset são independentes.</text>
+ <g fill="#26445c"><rect x="42" y="153" width="204" height="93" rx="13"/><rect x="279" y="153" width="204" height="93" rx="13"/><rect x="516" y="153" width="204" height="93" rx="13"/><rect x="753" y="153" width="204" height="93" rx="13"/></g>
+ <g text-anchor="middle" fill="#f1f5f9" font-size="23"><text x="144" y="209">Mundo 0</text><text x="381" y="209">Mundo 1</text><text x="618" y="209">Mundo 2</text><text x="855" y="209">Mundo 3</text></g>
+ <text x="500" y="301" text-anchor="middle" fill="#9cecc8" font-size="21">MJWarp organiza os mundos no mesmo lote de execução.</text>
+ </g>
+</svg>

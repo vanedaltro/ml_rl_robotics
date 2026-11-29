@@ -1,0 +1,4 @@
+PID   40 ms: ok   70 ms: falha   100 ms: falha
+LQR   40 ms: ok   70 ms: falha   100 ms: falha
+MPC   40 ms: ok   70 ms: falha   100 ms: falha
+PPO   40 ms: ok   70 ms: falha   100 ms: falha

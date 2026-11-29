@@ -1,0 +1,491 @@
+{
+  "config": {
+    "angulos": [
+      0,
+      -15,
+      15,
+      -40,
+      40,
+      180
+    ],
+    "segundos": 8,
+    "periodo_ms": 10.0,
+    "amostras_mpc": 32,
+    "horizonte_mpc_decisoes": 60,
+    "seed_mpc": 0,
+    "cpu": "arm64",
+    "sistema": "Darwin",
+    "python": "3.13.5",
+    "mujoco": "3.3.7",
+    "scipy": "1.17.1",
+    "numpy": "2.5.5",
+    "torch": "2.9.1",
+    "checkpoint": "ppo_carrinho.pt"
+  },
+  "controladores": {
+    "PID": {
+      "nominal": [
+        {
+          "angulo_graus": 0,
+          "sucesso": true,
+          "acomodacao_s": 0.0,
+          "decisoes": 800,
+          "mediana_us": 18.167076632380486,
+          "p95_us": 29.639457352459416,
+          "p99_us": 83.41294247657058,
+          "max_us": 120.95808051526546,
+          "acima_periodo_pct": 0.0
+        },
+        {
+          "angulo_graus": -15,
+          "sucesso": true,
+          "acomodacao_s": 0.6900000000000001,
+          "decisoes": 800,
+          "mediana_us": 18.00013706088066,
+          "p95_us": 23.00204942002892,
+          "p99_us": 115.8959837630391,
+          "max_us": 472.125131636858,
+          "acima_periodo_pct": 0.0
+        },
+        {
+          "angulo_graus": 15,
+          "sucesso": true,
+          "acomodacao_s": 0.6900000000000001,
+          "decisoes": 800,
+          "mediana_us": 18.167076632380486,
+          "p95_us": 29.846432153135527,
+          "p99_us": 110.26946594938619,
+          "max_us": 293.5000229626894,
+          "acima_periodo_pct": 0.0
+        },
+        {
+          "angulo_graus": -40,
+          "sucesso": false,
+          "acomodacao_s": null,
+          "decisoes": 101,
+          "mediana_us": 18.50002445280552,
+          "p95_us": 53.04114893078804,
+          "p99_us": 114.24999684095383,
+          "max_us": 135.45900583267212,
+          "acima_periodo_pct": 0.0
+        },
+        {
+          "angulo_graus": 40,
+          "sucesso": false,
+          "acomodacao_s": null,
+          "decisoes": 101,
+          "mediana_us": 19.37500201165676,
+          "p95_us": 45.457854866981506,
+          "p99_us": 64.20817226171494,
+          "max_us": 92.95903146266937,
+          "acima_periodo_pct": 0.0
+        },
+        {
+          "angulo_graus": 180,
+          "sucesso": false,
+          "acomodacao_s": null,
+          "decisoes": 800,
+          "mediana_us": 18.145539797842503,
+          "p95_us": 29.516522772610173,
+          "p99_us": 70.98611444234842,
+          "max_us": 3608.332946896553,
+          "acima_periodo_pct": 0.0
+        }
+      ],
+      "robustez": {
+        "haste_mais_pesada": {
+          "angulo_graus": 15,
+          "sucesso": true,
+          "acomodacao_s": 0.64,
+          "decisoes": 800,
+          "mediana_us": 18.08302477002144,
+          "p95_us": 30.2982167340815,
+          "p99_us": 81.95953909307714,
+          "max_us": 596.208032220602,
+          "acima_periodo_pct": 0.0
+        },
+        "atraso_20ms": {
+          "angulo_graus": 15,
+          "sucesso": true,
+          "acomodacao_s": 0.81,
+          "decisoes": 800,
+          "mediana_us": 17.999904230237007,
+          "p95_us": 23.797585163265385,
+          "p99_us": 85.38572117686267,
+          "max_us": 775.0829681754112,
+          "acima_periodo_pct": 0.0
+        },
+        "atraso_40ms": {
+          "angulo_graus": 15,
+          "sucesso": true,
+          "acomodacao_s": 0.9,
+          "decisoes": 800,
+          "mediana_us": 18.416903913021088,
+          "p95_us": 29.887689743190993,
+          "p99_us": 130.8003766462206,
+          "max_us": 2816.0421643406153,
+          "acima_periodo_pct": 0.0
+        },
+        "atraso_70ms": {
+          "angulo_graus": 15,
+          "sucesso": false,
+          "acomodacao_s": null,
+          "decisoes": 110,
+          "mediana_us": 18.332968465983868,
+          "p95_us": 31.542032957077026,
+          "p99_us": 154.8121799714862,
+          "max_us": 329.16711643338203,
+          "acima_periodo_pct": 0.0
+        }
+      }
+    },
+    "LQR": {
+      "nominal": [
+        {
+          "angulo_graus": 0,
+          "sucesso": true,
+          "acomodacao_s": 0.0,
+          "decisoes": 800,
+          "mediana_us": 11.3749410957098,
+          "p95_us": 18.794054631143805,
+          "p99_us": 67.34248483553527,
+          "max_us": 2014.5829766988754,
+          "acima_periodo_pct": 0.0
+        },
+        {
+          "angulo_graus": -15,
+          "sucesso": true,
+          "acomodacao_s": 0.99,
+          "decisoes": 800,
+          "mediana_us": 11.708005331456661,
+          "p95_us": 23.58825877308845,
+          "p99_us": 63.50747542455788,
+          "max_us": 183.08288417756557,
+          "acima_periodo_pct": 0.0
+        },
+        {
+          "angulo_graus": 15,
+          "sucesso": true,
+          "acomodacao_s": 0.99,
+          "decisoes": 800,
+          "mediana_us": 11.458992958068848,
+          "p95_us": 24.275016039609888,
+          "p99_us": 102.18630777671923,
+          "max_us": 548.5829897224903,
+          "acima_periodo_pct": 0.0
+        },
+        {
+          "angulo_graus": -40,
+          "sucesso": false,
+          "acomodacao_s": null,
+          "decisoes": 301,
+          "mediana_us": 11.792173609137535,
+          "p95_us": 26.667024940252304,
+          "p99_us": 89.62512947618961,
+          "max_us": 232.50002413988113,
+          "acima_periodo_pct": 0.0
+        },
+        {
+          "angulo_graus": 40,
+          "sucesso": false,
+          "acomodacao_s": null,
+          "decisoes": 301,
+          "mediana_us": 11.3749410957098,
+          "p95_us": 21.50004729628563,
+          "p99_us": 84.45908315479755,
+          "max_us": 9041.290963068604,
+          "acima_periodo_pct": 0.0
+        },
+        {
+          "angulo_graus": 180,
+          "sucesso": false,
+          "acomodacao_s": null,
+          "decisoes": 800,
+          "mediana_us": 11.249911040067673,
+          "p95_us": 20.779075566679214,
+          "p99_us": 106.29448806866988,
+          "max_us": 335.0421320647001,
+          "acima_periodo_pct": 0.0
+        }
+      ],
+      "robustez": {
+        "haste_mais_pesada": {
+          "angulo_graus": 15,
+          "sucesso": true,
+          "acomodacao_s": 0.96,
+          "decisoes": 800,
+          "mediana_us": 11.3749410957098,
+          "p95_us": 20.712160039693114,
+          "p99_us": 78.43602448701841,
+          "max_us": 1534.04101729393,
+          "acima_periodo_pct": 0.0
+        },
+        "atraso_20ms": {
+          "angulo_graus": 15,
+          "sucesso": true,
+          "acomodacao_s": 1.11,
+          "decisoes": 800,
+          "mediana_us": 11.708121746778488,
+          "p95_us": 20.004075486212965,
+          "p99_us": 56.120580993592704,
+          "max_us": 389.833003282547,
+          "acima_periodo_pct": 0.0
+        },
+        "atraso_40ms": {
+          "angulo_graus": 15,
+          "sucesso": true,
+          "acomodacao_s": 3.67,
+          "decisoes": 800,
+          "mediana_us": 11.707888916134834,
+          "p95_us": 21.585263311862942,
+          "p99_us": 55.77049916610116,
+          "max_us": 260.4159526526928,
+          "acima_periodo_pct": 0.0
+        },
+        "atraso_70ms": {
+          "angulo_graus": 15,
+          "sucesso": false,
+          "acomodacao_s": null,
+          "decisoes": 111,
+          "mediana_us": 11.3749410957098,
+          "p95_us": 22.145919501781464,
+          "p99_us": 42.85871982574469,
+          "max_us": 82.16709829866886,
+          "acima_periodo_pct": 0.0
+        }
+      }
+    },
+    "MPC": {
+      "nominal": [
+        {
+          "angulo_graus": 0,
+          "sucesso": true,
+          "acomodacao_s": 0.0,
+          "decisoes": 800,
+          "mediana_us": 20293.208537623286,
+          "p95_us": 36814.315232913934,
+          "p99_us": 51602.715223561965,
+          "max_us": 71652.87481620908,
+          "acima_periodo_pct": 100.0
+        },
+        {
+          "angulo_graus": -15,
+          "sucesso": true,
+          "acomodacao_s": 2.85,
+          "decisoes": 800,
+          "mediana_us": 18584.438017569482,
+          "p95_us": 30259.989341720924,
+          "p99_us": 44947.99641892314,
+          "max_us": 91702.25006528199,
+          "acima_periodo_pct": 100.0
+        },
+        {
+          "angulo_graus": 15,
+          "sucesso": true,
+          "acomodacao_s": 3.27,
+          "decisoes": 800,
+          "mediana_us": 18479.062360711396,
+          "p95_us": 32786.306575872,
+          "p99_us": 50425.06127152592,
+          "max_us": 113310.62507815659,
+          "acima_periodo_pct": 100.0
+        },
+        {
+          "angulo_graus": -40,
+          "sucesso": true,
+          "acomodacao_s": 2.74,
+          "decisoes": 800,
+          "mediana_us": 19928.791443817317,
+          "p95_us": 32836.08545316383,
+          "p99_us": 43217.44458749889,
+          "max_us": 98762.70801760256,
+          "acima_periodo_pct": 100.0
+        },
+        {
+          "angulo_graus": 40,
+          "sucesso": true,
+          "acomodacao_s": 2.24,
+          "decisoes": 800,
+          "mediana_us": 22701.146081089973,
+          "p95_us": 55151.18748880921,
+          "p99_us": 104226.41093842684,
+          "max_us": 323767.3328258097,
+          "acima_periodo_pct": 100.0
+        },
+        {
+          "angulo_graus": 180,
+          "sucesso": true,
+          "acomodacao_s": 1.42,
+          "decisoes": 800,
+          "mediana_us": 21614.874596707523,
+          "p95_us": 43093.855795450494,
+          "p99_us": 73998.20906110106,
+          "max_us": 264347.08293527365,
+          "acima_periodo_pct": 100.0
+        }
+      ],
+      "robustez": {
+        "haste_mais_pesada": {
+          "angulo_graus": 15,
+          "sucesso": true,
+          "acomodacao_s": 3.22,
+          "decisoes": 800,
+          "mediana_us": 21686.416468583047,
+          "p95_us": 80338.57058035207,
+          "p99_us": 142760.92937681818,
+          "max_us": 513758.1250164658,
+          "acima_periodo_pct": 100.0
+        },
+        "atraso_20ms": {
+          "angulo_graus": 15,
+          "sucesso": false,
+          "acomodacao_s": null,
+          "decisoes": 800,
+          "mediana_us": 21080.812555737793,
+          "p95_us": 50877.008342649744,
+          "p99_us": 87989.54507103184,
+          "max_us": 275749.9578874558,
+          "acima_periodo_pct": 100.0
+        },
+        "atraso_40ms": {
+          "angulo_graus": 15,
+          "sucesso": false,
+          "acomodacao_s": null,
+          "decisoes": 800,
+          "mediana_us": 17949.062399566174,
+          "p95_us": 40537.324291653924,
+          "p99_us": 79621.75158085296,
+          "max_us": 244824.24999587238,
+          "acima_periodo_pct": 100.0
+        },
+        "atraso_70ms": {
+          "angulo_graus": 15,
+          "sucesso": false,
+          "acomodacao_s": null,
+          "decisoes": 800,
+          "mediana_us": 18235.791474580765,
+          "p95_us": 32847.88482123984,
+          "p99_us": 55630.59476204216,
+          "max_us": 236212.29105629027,
+          "acima_periodo_pct": 100.0
+        }
+      }
+    },
+    "PPO": {
+      "nominal": [
+        {
+          "angulo_graus": 0,
+          "sucesso": true,
+          "acomodacao_s": 0.0,
+          "decisoes": 800,
+          "mediana_us": 99.8334726318717,
+          "p95_us": 308.93514631316043,
+          "p99_us": 751.3430481776594,
+          "max_us": 5459.957988932729,
+          "acima_periodo_pct": 0.0
+        },
+        {
+          "angulo_graus": -15,
+          "sucesso": true,
+          "acomodacao_s": 2.24,
+          "decisoes": 800,
+          "mediana_us": 99.95861910283566,
+          "p95_us": 285.77083721756924,
+          "p99_us": 641.4289819076654,
+          "max_us": 1433.1659767776728,
+          "acima_periodo_pct": 0.0
+        },
+        {
+          "angulo_graus": 15,
+          "sucesso": true,
+          "acomodacao_s": 3.89,
+          "decisoes": 800,
+          "mediana_us": 98.06244634091854,
+          "p95_us": 412.2604383155699,
+          "p99_us": 1529.8293880186948,
+          "max_us": 11125.707998871803,
+          "acima_periodo_pct": 0.25
+        },
+        {
+          "angulo_graus": -40,
+          "sucesso": false,
+          "acomodacao_s": null,
+          "decisoes": 73,
+          "mediana_us": 103.20800356566906,
+          "p95_us": 535.8586087822885,
+          "p99_us": 1983.7683346122512,
+          "max_us": 2636.958146467805,
+          "acima_periodo_pct": 0.0
+        },
+        {
+          "angulo_graus": 40,
+          "sucesso": true,
+          "acomodacao_s": 4.84,
+          "decisoes": 800,
+          "mediana_us": 96.95847984403372,
+          "p95_us": 379.2937844991679,
+          "p99_us": 1644.6056519634965,
+          "max_us": 11043.959064409137,
+          "acima_periodo_pct": 0.125
+        },
+        {
+          "angulo_graus": 180,
+          "sucesso": true,
+          "acomodacao_s": 5.6000000000000005,
+          "decisoes": 800,
+          "mediana_us": 108.39605238288641,
+          "p95_us": 777.8040948323891,
+          "p99_us": 6284.00000045076,
+          "max_us": 15896.624885499477,
+          "acima_periodo_pct": 0.75
+        }
+      ],
+      "robustez": {
+        "haste_mais_pesada": {
+          "angulo_graus": 15,
+          "sucesso": true,
+          "acomodacao_s": 3.83,
+          "decisoes": 800,
+          "mediana_us": 104.33304123580456,
+          "p95_us": 334.61885759606946,
+          "p99_us": 923.6593917012214,
+          "max_us": 8371.750125661492,
+          "acima_periodo_pct": 0.0
+        },
+        "atraso_20ms": {
+          "angulo_graus": 15,
+          "sucesso": true,
+          "acomodacao_s": 3.92,
+          "decisoes": 800,
+          "mediana_us": 99.33346882462502,
+          "p95_us": 246.28589162602998,
+          "p99_us": 569.6331779472529,
+          "max_us": 2491.2499357014894,
+          "acima_periodo_pct": 0.0
+        },
+        "atraso_40ms": {
+          "angulo_graus": 15,
+          "sucesso": true,
+          "acomodacao_s": 3.96,
+          "decisoes": 800,
+          "mediana_us": 101.56247299164534,
+          "p95_us": 285.18069302663196,
+          "p99_us": 669.7245151735824,
+          "max_us": 8027.833187952638,
+          "acima_periodo_pct": 0.0
+        },
+        "atraso_70ms": {
+          "angulo_graus": 15,
+          "sucesso": false,
+          "acomodacao_s": null,
+          "decisoes": 800,
+          "mediana_us": 104.68752589076757,
+          "p95_us": 324.5266387239098,
+          "p99_us": 862.9291830584405,
+          "max_us": 11864.625150337815,
+          "acima_periodo_pct": 0.125
+        }
+      }
+    }
+  }
+}

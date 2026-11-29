@@ -22,6 +22,10 @@ A [trilha de Reinforcement Learning](rl-em-5-minutos/) reúne 15 laboratórios e
 
 **Capítulo bônus:** [Gymnasium e MuJoCo, da física ao primeiro PPO](rl-em-5-minutos/bonus-mujoco-gymnasium/). Experimente um ambiente pronto, crie o seu em MJCF e treine em CPU.
 
+## Robótica com rodas
+
+[Série com oito episódios e quatro extras](robotica-com-rodas/): modelagem em MJCF, Gymnasium, PPO, robustez em simulação e um comparativo de PID, LQR, MPC e PPO. Cada laboratório tem código e testes.
+
 ## Capítulos
 
 | Nº | Código e instruções | Artigo |
@@ -53,4 +57,4 @@ A [trilha de Reinforcement Learning](rl-em-5-minutos/) reúne 15 laboratórios e
 | 26 | [Calibração, mudança de distribuição e abstenção](capitulos/26-calibracao-e-abstencao/) | [LinkedIn](https://www.linkedin.com/pulse/quando-o-modelo-deve-dizer-n%C3%A3o-sei-calibra%C3%A7%C3%A3o-imagens-santos-daltro-ujexe/) |
 | 27 | [Matemática do backpropagation em NumPy](capitulos/27-matematica-backpropagation/) | [LinkedIn](https://www.linkedin.com/pulse/do-s%C3%ADmbolo-ao-c%C3%B3digo-matem%C3%A1tica-backpropagation-antes-santos-daltro-wesbe/) |
 
-Resultados de laboratórios sintéticos e tempos de execução dependem da configuração e não são métricas de produção. O repositório não inclui bases externas nem pesos. Veja a [licença MIT](LICENSE) para o código; datasets de terceiros têm condições próprias.
+Resultados de laboratórios sintéticos e tempos de execução dependem da configuração e não são métricas de produção. O repositório não inclui bases externas. Os pesos do carrinho-pêndulo são a exceção documentada no episódio 8. Veja a [licença MIT](LICENSE) para o código; datasets de terceiros têm condições próprias.

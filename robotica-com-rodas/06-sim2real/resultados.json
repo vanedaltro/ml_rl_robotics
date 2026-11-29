@@ -1,0 +1,50 @@
+{
+  "ajuste_nominal": {
+    "ganhos": [
+      33,
+      8
+    ],
+    "nominal": {
+      "quedas": 0,
+      "mundos": 32,
+      "rms_rad": 0.016420932297902376,
+      "comando_quadratico": 0.3209815527005103
+    },
+    "variado": {
+      "quedas": 0,
+      "mundos": 32,
+      "rms_rad": 0.031073806306537506,
+      "comando_quadratico": 1.770596530120528
+    },
+    "estresse": {
+      "quedas": 1,
+      "mundos": 32,
+      "rms_rad": 0.05518852447860947,
+      "comando_quadratico": 5.264260860606626
+    }
+  },
+  "ajuste_variado": {
+    "ganhos": [
+      27,
+      6
+    ],
+    "nominal": {
+      "quedas": 0,
+      "mundos": 32,
+      "rms_rad": 0.018475486449558126,
+      "comando_quadratico": 0.28642054355815005
+    },
+    "variado": {
+      "quedas": 0,
+      "mundos": 32,
+      "rms_rad": 0.03585612442290276,
+      "comando_quadratico": 1.3011793306917205
+    },
+    "estresse": {
+      "quedas": 2,
+      "mundos": 32,
+      "rms_rad": 0.0647252831688626,
+      "comando_quadratico": 3.993963872979558
+    }
+  }
+}

@@ -22,6 +22,18 @@ Os laboratórios 1–7 foram escritos a partir dos conceitos apresentados nos v�
 | Extra · Modelo aprendido + LQR/MPC | [Extras](extras/) | Melhora de previsão versus qualidade de controle |
 | 08 · Um pêndulo, quatro controladores | [PID, LQR, MPC e PPO](08-carrinho-pendulo/) | Ângulo, tempo por decisão e robustez |
 
+<!-- publicacoes-inicio -->
+## No LinkedIn
+
+| Parte | Artigo com vídeos | Post |
+| --- | --- | --- |
+| 1/4 | [Do modelo ao equilíbrio](https://www.linkedin.com/pulse/rob%25C3%25B3tica-com-rodas-14-do-modelo-mjcf-ao-equil%25C3%25ADbrio-santos-daltro-u5pae/) | [Post](https://www.linkedin.com/feed/update/urn:li:ugcPost:7532835026812612609/) |
+| 2/4 | [Gymnasium, MuJoCo Warp e PPO](https://www.linkedin.com/pulse/rob%25C3%25B3tica-com-rodas-24-gymnasium-mujoco-warp-e-ppo-santos-daltro-8dd3e/) | [Post](https://www.linkedin.com/feed/update/urn:li:ugcPost:7532836670904389632/) |
+| 3/4 | [Robustez e sim-to-real](https://www.linkedin.com/pulse/rob%25C3%25B3tica-com-rodas-34-robustez-controle-e-sim-to-real-santos-daltro-gtb0e/) | [Post](https://www.linkedin.com/feed/update/urn:li:ugcPost:7532836759064334336/) |
+| 4/4 | [PID, LQR, MPC e PPO](https://www.linkedin.com/pulse/rob%25C3%25B3tica-com-rodas-44-pid-lqr-mpc-e-ppo-mesmo-santos-daltro-cfh7e/) | [Post](https://www.linkedin.com/feed/update/urn:li:ugcPost:7532836924735049728/) |
+
+<!-- publicacoes-fim -->
+
 ## Testes locais
 
 Use Python 3.13. A instalação inicial precisa de rede; os testes de CPU não baixam datasets. O caminho opcional em GPU exige NVIDIA/CUDA e dependências descritas no episódio 4.
@@ -33,6 +45,8 @@ source .venv/bin/activate
 python -m pip install -r requirements.txt
 python validar.py
 ```
+
+**Validação local:** 44 testes em nove pastas no Mac Apple Silicon com Python 3.13.5 (CPU). O roteiro MJWarp/CUDA não foi executado e o episódio 7 não aciona hardware.
 
 Cada laboratório traz outras experiências no seu README. Execute os comandos a partir da pasta indicada. Tempos medidos dependem do computador; os testes de regressão não prometem um prazo de execução em hardware real.
 

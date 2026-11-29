@@ -1,0 +1,125 @@
+{
+  "platform": "macOS-26.7-arm64-arm-64bit-Mach-O",
+  "python": "3.13.5",
+  "gymnasium": "1.2.2",
+  "mujoco": "3.3.7",
+  "pytorch": "2.9.1",
+  "sb3": "2.7.1",
+  "numpy": "2.5.5",
+  "dt_s": 0.01,
+  "episode_step_limit": 500,
+  "episodes_per_profile_and_checkpoint": 30,
+  "latency_samples_per_checkpoint": 5000,
+  "torch_threads": 1,
+  "evaluation_seed_starts": {
+    "nominal": 100000,
+    "stress": 200000
+  },
+  "training": [
+    {
+      "algorithm": "PPO",
+      "train_seed": 11,
+      "interactions": 32768,
+      "gradient_updates_reported_by_sb3": 640,
+      "training_seconds_concurrent": 11.476075541926548
+    },
+    {
+      "algorithm": "PPO",
+      "train_seed": 23,
+      "interactions": 32768,
+      "gradient_updates_reported_by_sb3": 640,
+      "training_seconds_concurrent": 11.794775041984394
+    },
+    {
+      "algorithm": "PPO",
+      "train_seed": 37,
+      "interactions": 32768,
+      "gradient_updates_reported_by_sb3": 640,
+      "training_seconds_concurrent": 11.348295458126813
+    },
+    {
+      "algorithm": "PPO",
+      "train_seed": 41,
+      "interactions": 32768,
+      "gradient_updates_reported_by_sb3": 640,
+      "training_seconds_concurrent": 11.274553790921345
+    },
+    {
+      "algorithm": "PPO",
+      "train_seed": 53,
+      "interactions": 32768,
+      "gradient_updates_reported_by_sb3": 640,
+      "training_seconds_concurrent": 11.722262457944453
+    },
+    {
+      "algorithm": "SAC",
+      "train_seed": 11,
+      "interactions": 32768,
+      "gradient_updates_reported_by_sb3": 7936,
+      "training_seconds_concurrent": 30.441007875138894
+    },
+    {
+      "algorithm": "SAC",
+      "train_seed": 23,
+      "interactions": 32768,
+      "gradient_updates_reported_by_sb3": 7936,
+      "training_seconds_concurrent": 29.88411054201424
+    },
+    {
+      "algorithm": "SAC",
+      "train_seed": 37,
+      "interactions": 32768,
+      "gradient_updates_reported_by_sb3": 7936,
+      "training_seconds_concurrent": 27.752011250006035
+    },
+    {
+      "algorithm": "SAC",
+      "train_seed": 41,
+      "interactions": 32768,
+      "gradient_updates_reported_by_sb3": 7936,
+      "training_seconds_concurrent": 25.370012667030096
+    },
+    {
+      "algorithm": "SAC",
+      "train_seed": 53,
+      "interactions": 32768,
+      "gradient_updates_reported_by_sb3": 7936,
+      "training_seconds_concurrent": 24.487952542025596
+    },
+    {
+      "algorithm": "TD3",
+      "train_seed": 11,
+      "interactions": 32768,
+      "gradient_updates_reported_by_sb3": 7936,
+      "training_seconds_concurrent": 20.70221308292821
+    },
+    {
+      "algorithm": "TD3",
+      "train_seed": 23,
+      "interactions": 32768,
+      "gradient_updates_reported_by_sb3": 7936,
+      "training_seconds_concurrent": 19.794900875072926
+    },
+    {
+      "algorithm": "TD3",
+      "train_seed": 37,
+      "interactions": 32768,
+      "gradient_updates_reported_by_sb3": 7936,
+      "training_seconds_concurrent": 20.107786832842976
+    },
+    {
+      "algorithm": "TD3",
+      "train_seed": 41,
+      "interactions": 32768,
+      "gradient_updates_reported_by_sb3": 7936,
+      "training_seconds_concurrent": 18.1587014158722
+    },
+    {
+      "algorithm": "TD3",
+      "train_seed": 53,
+      "interactions": 32768,
+      "gradient_updates_reported_by_sb3": 7936,
+      "training_seconds_concurrent": 18.74854570790194
+    }
+  ]
+}

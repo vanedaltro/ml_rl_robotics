@@ -50,6 +50,10 @@ python validar.py
 
 Cada laboratório traz outras experiências no seu README. Execute os comandos a partir da pasta indicada. Tempos medidos dependem do computador; os testes de regressão não prometem um prazo de execução em hardware real.
 
+## Laboratório complementar
+
+[PPO × SAC × TD3 no carrinho-pêndulo](09-ppo-sac-td3/): 15 treinos com o mesmo orçamento de interações; avaliação com sementes separadas, esforço, saídas de trilho e medição do prazo de 10 ms. O laboratório tem sua própria instalação e seus 9 testes.
+
 ## Do modelo ao controle
 
 ```text

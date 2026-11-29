@@ -1,0 +1,281 @@
+{
+  "PPO": {
+    "nominal": {
+      "episodes": 150,
+      "return_mean": 112.19514345135829,
+      "return_seed_sd": 74.55384360186677,
+      "rail_exits": 41,
+      "invalid": 0,
+      "settled": 0,
+      "full_episodes": 109,
+      "force_rms_survivors_n": 7.205552689037421,
+      "by_seed": [
+        {
+          "seed": 11,
+          "return_mean": 29.154557184731697,
+          "rail_pct": 0.0,
+          "force_rms_survivors_n": 8.200269077154916
+        },
+        {
+          "seed": 23,
+          "return_mean": 191.6374828953565,
+          "rail_pct": 0.0,
+          "force_rms_survivors_n": 8.7499667533344
+        },
+        {
+          "seed": 37,
+          "return_mean": 190.92003095751252,
+          "rail_pct": 0.0,
+          "force_rms_survivors_n": 4.869147304534626
+        },
+        {
+          "seed": 41,
+          "return_mean": 76.45721845766676,
+          "rail_pct": 40.0,
+          "force_rms_survivors_n": 6.9439369596159946
+        },
+        {
+          "seed": 53,
+          "return_mean": 72.80642776152396,
+          "rail_pct": 96.66666666666667,
+          "force_rms_survivors_n": 5.832883781272768
+        }
+      ]
+    },
+    "stress": {
+      "episodes": 150,
+      "return_mean": 107.0682150329978,
+      "return_seed_sd": 96.18684973313152,
+      "rail_exits": 47,
+      "invalid": 0,
+      "settled": 0,
+      "full_episodes": 103,
+      "force_rms_survivors_n": 7.553750307442334,
+      "by_seed": [
+        {
+          "seed": 11,
+          "return_mean": -36.288944497507096,
+          "rail_pct": 0.0,
+          "force_rms_survivors_n": 9.085739395686355
+        },
+        {
+          "seed": 23,
+          "return_mean": 162.5652978177963,
+          "rail_pct": 0.0,
+          "force_rms_survivors_n": 9.264526176125203
+        },
+        {
+          "seed": 37,
+          "return_mean": 219.4516258977136,
+          "rail_pct": 0.0,
+          "force_rms_survivors_n": 4.698516693582149
+        },
+        {
+          "seed": 41,
+          "return_mean": 79.87820472457749,
+          "rail_pct": 73.33333333333333,
+          "force_rms_survivors_n": 6.998798294820828
+        },
+        {
+          "seed": 53,
+          "return_mean": 109.73489122240865,
+          "rail_pct": 83.33333333333334,
+          "force_rms_survivors_n": 6.1164854692365
+        }
+      ]
+    },
+    "latency": {
+      "samples": 25000,
+      "p50_median_us": 68.417,
+      "p99_median_us": 146.01333000000028,
+      "max_us": 466.833,
+      "over_10ms": 0
+    }
+  },
+  "SAC": {
+    "nominal": {
+      "episodes": 150,
+      "return_mean": 124.94392779554923,
+      "return_seed_sd": 44.23220943703196,
+      "rail_exits": 116,
+      "invalid": 0,
+      "settled": 0,
+      "full_episodes": 34,
+      "force_rms_survivors_n": 5.656951569432754,
+      "by_seed": [
+        {
+          "seed": 11,
+          "return_mean": 142.86390752776666,
+          "rail_pct": 60.0,
+          "force_rms_survivors_n": 5.59711088101631
+        },
+        {
+          "seed": 23,
+          "return_mean": 82.26912296550321,
+          "rail_pct": 100.0,
+          "force_rms_survivors_n": null
+        },
+        {
+          "seed": 37,
+          "return_mean": 193.44056550857673,
+          "rail_pct": 30.0,
+          "force_rms_survivors_n": 5.797835998106857
+        },
+        {
+          "seed": 41,
+          "return_mean": 107.26982398621638,
+          "rail_pct": 100.0,
+          "force_rms_survivors_n": null
+        },
+        {
+          "seed": 53,
+          "return_mean": 98.87621898968327,
+          "rail_pct": 96.66666666666667,
+          "force_rms_survivors_n": 3.416466828273921
+        }
+      ]
+    },
+    "stress": {
+      "episodes": 150,
+      "return_mean": 82.195574349623,
+      "return_seed_sd": 31.43220153730403,
+      "rail_exits": 106,
+      "invalid": 0,
+      "settled": 0,
+      "full_episodes": 44,
+      "force_rms_survivors_n": 5.548936883632716,
+      "by_seed": [
+        {
+          "seed": 11,
+          "return_mean": 103.89438272547248,
+          "rail_pct": 50.0,
+          "force_rms_survivors_n": 6.013927678106951
+        },
+        {
+          "seed": 23,
+          "return_mean": 46.44120983020273,
+          "rail_pct": 100.0,
+          "force_rms_survivors_n": null
+        },
+        {
+          "seed": 37,
+          "return_mean": 103.89012699680876,
+          "rail_pct": 50.0,
+          "force_rms_survivors_n": 6.044398306320785
+        },
+        {
+          "seed": 41,
+          "return_mean": 49.196549384255356,
+          "rail_pct": 100.0,
+          "force_rms_survivors_n": null
+        },
+        {
+          "seed": 53,
+          "return_mean": 107.55560281137566,
+          "rail_pct": 53.333333333333336,
+          "force_rms_survivors_n": 4.519880936673105
+        }
+      ]
+    },
+    "latency": {
+      "samples": 25000,
+      "p50_median_us": 95.7705,
+      "p99_median_us": 193.33482,
+      "max_us": 768.125,
+      "over_10ms": 0
+    }
+  },
+  "TD3": {
+    "nominal": {
+      "episodes": 150,
+      "return_mean": 73.94322710631685,
+      "return_seed_sd": 20.179403609211647,
+      "rail_exits": 148,
+      "invalid": 0,
+      "settled": 0,
+      "full_episodes": 2,
+      "force_rms_survivors_n": 8.788145740386827,
+      "by_seed": [
+        {
+          "seed": 11,
+          "return_mean": 74.06069584352599,
+          "rail_pct": 100.0,
+          "force_rms_survivors_n": null
+        },
+        {
+          "seed": 23,
+          "return_mean": 74.45859085654764,
+          "rail_pct": 100.0,
+          "force_rms_survivors_n": null
+        },
+        {
+          "seed": 37,
+          "return_mean": 48.786824611011774,
+          "rail_pct": 100.0,
+          "force_rms_survivors_n": null
+        },
+        {
+          "seed": 41,
+          "return_mean": 67.56357182357281,
+          "rail_pct": 100.0,
+          "force_rms_survivors_n": null
+        },
+        {
+          "seed": 53,
+          "return_mean": 104.84645239692604,
+          "rail_pct": 93.33333333333333,
+          "force_rms_survivors_n": 8.788145740386827
+        }
+      ]
+    },
+    "stress": {
+      "episodes": 150,
+      "return_mean": 39.90433936352567,
+      "return_seed_sd": 8.685103896034764,
+      "rail_exits": 150,
+      "invalid": 0,
+      "settled": 0,
+      "full_episodes": 0,
+      "force_rms_survivors_n": null,
+      "by_seed": [
+        {
+          "seed": 11,
+          "return_mean": 35.569835809790526,
+          "rail_pct": 100.0,
+          "force_rms_survivors_n": null
+        },
+        {
+          "seed": 23,
+          "return_mean": 45.849948585387885,
+          "rail_pct": 100.0,
+          "force_rms_survivors_n": null
+        },
+        {
+          "seed": 37,
+          "return_mean": 26.547102492730165,
+          "rail_pct": 100.0,
+          "force_rms_survivors_n": null
+        },
+        {
+          "seed": 41,
+          "return_mean": 46.08101056884929,
+          "rail_pct": 100.0,
+          "force_rms_survivors_n": null
+        },
+        {
+          "seed": 53,
+          "return_mean": 45.47379936087053,
+          "rail_pct": 100.0,
+          "force_rms_survivors_n": null
+        }
+      ]
+    },
+    "latency": {
+      "samples": 25000,
+      "p50_median_us": 73.584,
+      "p99_median_us": 153.37875000000008,
+      "max_us": 504.208,
+      "over_10ms": 0
+    }
+  }
+}

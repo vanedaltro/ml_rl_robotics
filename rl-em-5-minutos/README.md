@@ -24,6 +24,10 @@ Uma trilha de **15 laboratórios**, do GridWorld em Python ao controle de locomo
 
 Leitura complementar: [A matemática do Reinforcement Learning: de Bellman ao PPO](https://www.linkedin.com/pulse/matem%25C3%25A1tica-do-reinforcement-learning-de-bellman-ao-santos-daltro-7hofe/).
 
+## Continue na prática
+
+[Bônus: Gymnasium e MuJoCo](bonus-mujoco-gymnasium/) conecta a física ao loop de RL, com ambiente próprio em MJCF, vídeo opcional e treino PPO em CPU. É um complemento, não um episódio numerado.
+
 ## Como rodar e validar
 
 Para um capítulo, entre na pasta e siga o README. A trilha foi validada com Python 3.13.5 e PyTorch 2.9.1 em CPU no macOS (Apple Silicon). Para verificar a trilha inteira a partir deste diretório:

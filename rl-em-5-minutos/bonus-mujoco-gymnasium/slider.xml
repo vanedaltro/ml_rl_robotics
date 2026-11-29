@@ -1,0 +1,15 @@
+<mujoco model="carrinho_guiado">
+  <compiler angle="radian"/>
+  <option timestep="0.01" gravity="0 0 -9.81"/>
+  <worldbody>
+    <geom name="chao" type="plane" size="2 2 0.1" rgba=".18 .22 .28 1"/>
+    <body name="carrinho" pos="0 0 .16">
+      <joint name="trilho" type="slide" axis="1 0 0" damping="1.5"
+             limited="true" range="-1.5 1.5"/>
+      <geom type="box" size=".15 .10 .10" mass="1" rgba=".20 .75 .70 1"/>
+    </body>
+  </worldbody>
+  <actuator>
+    <motor name="motor" joint="trilho" gear="4" ctrllimited="true" ctrlrange="-1 1"/>
+  </actuator>
+</mujoco>

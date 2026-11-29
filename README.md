@@ -20,6 +20,8 @@ No PowerShell, ative o ambiente com `.venv\Scripts\Activate.ps1`. Os exemplos cu
 
 A [trilha de Reinforcement Learning](rl-em-5-minutos/) reúne 15 laboratórios executáveis, do [GridWorld em Python puro](rl-em-5-minutos/01-introducao/) a PPO, aprendizado multiagente e locomoção simulada. O [validador da trilha](rl-em-5-minutos/validar.py) roda os testes e uma demonstração curta de cada capítulo.
 
+**Capítulo bônus:** [Gymnasium e MuJoCo, da física ao primeiro PPO](rl-em-5-minutos/bonus-mujoco-gymnasium/). Experimente um ambiente pronto, crie o seu em MJCF e treine em CPU.
+
 ## Capítulos
 
 | Nº | Código e instruções | Artigo |

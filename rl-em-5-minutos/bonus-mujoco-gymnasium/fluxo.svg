@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="380" viewBox="0 0 960 380" role="img" aria-labelledby="title desc">
+<title id="title">Da política à física: Gymnasium e MuJoCo</title>
+<desc id="desc">O agente escolhe uma ação. O ambiente usa a ação em quatro passos do MuJoCo, calcula a recompensa e devolve a observação e os sinais de término e truncamento.</desc>
+<rect width="960" height="380" fill="#10212b" rx="24"/>
+<g font-family="system-ui, sans-serif">
+<text x="40" y="54" fill="#76e5ca" font-size="17" font-weight="700">GYMNASIUM + MUJOCO · O CONTRATO DE UM PASSO</text>
+<text x="40" y="102" fill="#fff5df" font-size="34" font-weight="750">Uma ação, quatro passos de física</text>
+<g fill="#213d49">
+<rect x="40" y="151" width="240" height="100" rx="14"/><rect x="360" y="151" width="240" height="100" rx="14"/><rect x="680" y="151" width="240" height="100" rx="14"/>
+</g>
+<g text-anchor="middle">
+<g fill="#76e5ca" font-weight="700" font-size="21"><text x="160" y="190">POLÍTICA</text><text x="480" y="190">GYMNASIUM</text><text x="800" y="190">MUJOCO</text></g>
+<g fill="#fff5df" font-size="16"><text x="160" y="220">Escolhe a ação</text><text x="480" y="220">Define tarefa e recompensa</text><text x="800" y="220">Integra a dinâmica</text></g>
+<g fill="#f7c581" font-size="32"><text x="320" y="213">→</text><text x="640" y="213">→</text></g>
+</g>
+<path d="M800 269 V294 H160 V269" fill="none" stroke="#76e5ca" stroke-width="2"/>
+<path d="M152 276 L160 268 L168 276" fill="none" stroke="#76e5ca" stroke-width="2"/>
+<text x="480" y="329" text-anchor="middle" fill="#fff5df" font-size="17">observação · recompensa · terminated · truncated · info</text>
+<text x="480" y="354" text-anchor="middle" fill="#b9cfce" font-size="14">Carrinho do tutorial: 4 × 10 ms de física = 40 ms entre decisões.</text>
+</g></svg>

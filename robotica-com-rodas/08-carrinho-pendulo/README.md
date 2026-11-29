@@ -44,6 +44,23 @@ O modelo integra a física em **2 ms** e mantém a força constante por cinco su
 
 Os arquivos registram mediana, p95, p99, máximo e fração acima de 10 ms. São tempos da decisão em CPU, sem leitura de sensores reais, integração da física, escalonamento de tempo real ou despacho do motor. Uma mediana abaixo de 10 ms não comprova tempo real. Estes testes são apenas em simulação.
 
+## Resultado no Mac: o que o vídeo não mede
+
+Rodamos o perfil amostrado de 8 segundos em Mac ARM64, Python 3.13.5. A mediana abaixo é **a mediana das medianas dos seis casos**, não um resultado universal de latência.
+
+| Método | Casos nominais bem-sucedidos | Tempo por decisão | Haste +50% | Atraso 20 / 40 / 70 ms |
+|---|---:|---:|---|---|
+| PID | 3/6 | 18,2 µs | passa | passa / passa / falha |
+| LQR | 3/6 | 11,4 µs | passa | passa / passa / falha |
+| MPC (32 sequências) | 6/6 | 20,1 ms | passa | falha / falha / falha |
+| PPO (checkpoint fornecido) | 5/6 | 99,9 µs | passa | passa / passa / falha |
+
+O MPC recuperou o pêndulo até partindo de 180°, mas ultrapassou o prazo de 10 ms em **100%** das decisões nominais nessa execução. Para PPO, os raros picos acima do prazo chegaram a 0,75% em um dos seis casos. Os atrasos da tabela são simulações separadas, sempre partindo de +15°. Não devem ser confundidos com a duração de cálculo, nem com tempo de ponta a ponta.
+
+A [grade adicional de 36 ângulos](resultados-macos-grade-classicos-ppo.json) encontrou 7/36 para PID e LQR (de −30° a +30°, em passos de 10°) e 35/36 para PPO (falhou em −40°, mas passou em +40° e +180°). O MPC só foi executado na grade de seis pontos. A varredura do vídeo vai apenas de 0° a 180° e não revela essa assimetria. Os dados por ensaio, inclusive percentis, estão no [relatório dos seis casos](resultados-macos-amostra.json).
+
+A validação incluiu 9 testes e um treino rápido com 4.096 interações seguido de recarga do checkpoint. Isso confirma que o fluxo de treino funciona, não que é suficiente para aprender o swing-up. Os resultados acima referentes ao PPO usam o checkpoint fornecido com o vídeo.
+
 ## Código e dados
 
 - `carrinho_pendulo.xml` e `comum.py`: modelo e laço de avaliação.

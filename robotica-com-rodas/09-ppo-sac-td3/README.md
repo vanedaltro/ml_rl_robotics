@@ -2,6 +2,8 @@
 
 Benchmark didático, em CPU, com a mesma física do [episódio 8](../08-carrinho-pendulo/), mas com novos agentes, distribuição inicial, sementes e avaliação. O protocolo não compara diretamente os resultados novos com a antiga grade de seis ângulos.
 
+[Artigo no LinkedIn](https://www.linkedin.com/pulse/ppo-sac-td3-tr%C3%AAs-agentes-um-carrinho-p%C3%AAndulo-e-10-ms-santos-daltro-28wce/) · [Post no LinkedIn](https://www.linkedin.com/feed/update/urn:li:ugcPost:7532852613302648832/)
+
 ![Protocolo do benchmark: cinco subpassos de 2 ms, três políticas e avaliação separada](ilustracoes/01-protocolo.png)
 
 ## Reproduzir

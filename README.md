@@ -61,5 +61,6 @@ A [trilha de Reinforcement Learning](rl-em-5-minutos/) reúne 15 laboratórios e
 | 29 | [Qualidade dos dados e monitoramento de ML em produção](capitulos/29-monitoramento-producao/) | [Artigo](https://www.linkedin.com/pulse/monitoramento-de-ml-em-produ%C3%A7%C3%A3o-quando-investigar-ou-santos-daltro-il10f/) · [Post](https://www.linkedin.com/feed/update/urn:li:ugcPost:7533125744835870720/) |
 | 30 | [Backpropagation de uma CNN do zero](capitulos/30-cnn-backpropagation/) | [Artigo](https://www.linkedin.com/pulse/backpropagation-de-uma-cnn-do-zero-pixel-ao-gradiente-santos-daltro-o7snf/) · [Post](https://lnkd.in/p/d4j_E5iK) |
 | 31 | [Do modelo treinado à API: antifraude e churn](capitulos/31-modelo-api/) | [Artigo](https://www.linkedin.com/pulse/do-modelo-treinado-%C3%A0-api-antifraude-em-python-e-rust-santos-daltro-jfcnf/) · [Post](https://lnkd.in/p/dcEPqDXt) |
+| 32 | [Mini Transformer ternário: float, STE e treino direto](capitulos/32-transformer-ternario/) | [Artigo ilustrado no repositório](capitulos/32-transformer-ternario/artigo.md) |
 
 Resultados de laboratórios sintéticos e tempos de execução dependem da configuração e não são métricas de produção. O repositório não inclui bases externas. Os pesos do carrinho-pêndulo são a exceção documentada no episódio 8. Veja a [licença MIT](LICENSE) para o código; datasets de terceiros têm condições próprias.

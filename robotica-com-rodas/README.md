@@ -56,7 +56,7 @@ Cada laboratório traz outras experiências no seu README. Execute os comandos a
 
 [JAX na prática](10-jax/): gradientes por exemplo, integração de EDOs e rollouts diferenciáveis em lote no carrinho-pêndulo. Inclui comparação de gradientes com PyTorch.
 
-[Sensores incompletos e memória](11-sensores-memoria/): mesmo LQR, quatro fontes de informação e avaliação pareada no MuJoCo.
+[Sensores incompletos e memória](11-sensores-memoria/): mesmo LQR, quatro fontes de informação e avaliação pareada no MuJoCo. [Artigo](https://www.linkedin.com/pulse/o-rob%C3%B4-v%C3%AA-posi%C3%A7%C3%A3o-mas-n%C3%A3o-velocidade-duas-leituras-ou-santos-daltro-zpwdf/) · [Post](https://lnkd.in/p/dMXWNHUZ).
 
 ## Do modelo ao controle
 

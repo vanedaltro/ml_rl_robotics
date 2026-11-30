@@ -1,0 +1,40 @@
+{
+  "jax": "0.12.1",
+  "backend": "cpu",
+  "ml": {
+    "peso_estimado": 2.9999992847442627,
+    "gradientes_em_zero": [
+      -24.0,
+      -6.0,
+      0.0,
+      -6.0,
+      -24.0
+    ]
+  },
+  "edo": {
+    "erro_maximo_x": 4.470348358154297e-07,
+    "omega_estimado": 1.7000000476837158,
+    "mse_inicial": 0.636681854724884,
+    "mse_final": 3.001507666001123e-14
+  },
+  "controle": {
+    "mundos": 64,
+    "estados_shape": [
+      64,
+      49,
+      4
+    ],
+    "recompensa_media_por_passo": -0.022751249372959137,
+    "gradiente_custo_politica": [
+      -0.014899883419275284,
+      -0.08749423921108246,
+      -0.05603606998920441,
+      -0.04688650369644165
+    ],
+    "custo_treino_apos_ajuste": 0.012527121230959892,
+    "custo_teste_antes_ajuste": 0.02532878890633583,
+    "custo_teste_apos_ajuste": 0.014474156312644482,
+    "primeira_chamada_ms": 646.7027510002481,
+    "media_aquecida_ms": 0.241829166664805
+  }
+}

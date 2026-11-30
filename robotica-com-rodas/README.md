@@ -54,6 +54,8 @@ Cada laboratório traz outras experiências no seu README. Execute os comandos a
 
 [PPO × SAC × TD3 no carrinho-pêndulo](09-ppo-sac-td3/): 15 treinos com o mesmo orçamento de interações; avaliação com sementes separadas, esforço, saídas de trilho e medição do prazo de 10 ms. O laboratório tem sua própria instalação e seus 9 testes.
 
+[JAX na prática](10-jax/): gradientes por exemplo, integração de EDOs e rollouts diferenciáveis em lote no carrinho-pêndulo. Inclui comparação de gradientes com PyTorch.
+
 ## Do modelo ao controle
 
 ```text

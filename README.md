@@ -57,4 +57,6 @@ A [trilha de Reinforcement Learning](rl-em-5-minutos/) reúne 15 laboratórios e
 | 26 | [Calibração, mudança de distribuição e abstenção](capitulos/26-calibracao-e-abstencao/) | [LinkedIn](https://www.linkedin.com/pulse/quando-o-modelo-deve-dizer-n%C3%A3o-sei-calibra%C3%A7%C3%A3o-imagens-santos-daltro-ujexe/) |
 | 27 | [Matemática do backpropagation em NumPy](capitulos/27-matematica-backpropagation/) | [LinkedIn](https://www.linkedin.com/pulse/do-s%C3%ADmbolo-ao-c%C3%B3digo-matem%C3%A1tica-backpropagation-antes-santos-daltro-wesbe/) |
 
+| 28 | [ML clássico: regressão logística, boosting e MLP para fraude sintética](capitulos/28-ml-classico-fraude/) | A publicar |
+
 Resultados de laboratórios sintéticos e tempos de execução dependem da configuração e não são métricas de produção. O repositório não inclui bases externas. Os pesos do carrinho-pêndulo são a exceção documentada no episódio 8. Veja a [licença MIT](LICENSE) para o código; datasets de terceiros têm condições próprias.

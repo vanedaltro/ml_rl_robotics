@@ -1,0 +1,180 @@
+{
+  "as_of_dia": 49,
+  "seed": 2026,
+  "eventos_por_coorte": 1500,
+  "maturidade_dias": 14,
+  "limiar": 0.6,
+  "custos_ilustrativos": {
+    "fp": 15,
+    "fn": 250
+  },
+  "coortes": [
+    {
+      "dia": 0,
+      "release": "v1",
+      "eventos": 1500,
+      "falhas_contrato": {},
+      "roteadas_revisao": 0,
+      "linhas_validas": 1500,
+      "tv_valor": 0.0,
+      "taxa_alerta": 0.38133333333333336,
+      "taxa_alerta_sombra_v1": null,
+      "rotulos_disponiveis": 1500,
+      "rotulos_cobertura": 1.0,
+      "estado_rotulos": "maduro",
+      "desempenho": {
+        "vp": 100,
+        "fp": 472,
+        "fn": 21,
+        "vn": 907,
+        "precisao": 0.17482517482517482,
+        "recall": 0.8264462809917356,
+        "custo_ilustrativo": 12330
+      },
+      "fallback_v1_mesmas_linhas": null,
+      "cenario": "referencia",
+      "acao_sugerida": "manter_monitoramento"
+    },
+    {
+      "dia": 7,
+      "release": "v1",
+      "eventos": 1500,
+      "falhas_contrato": {},
+      "roteadas_revisao": 0,
+      "linhas_validas": 1500,
+      "tv_valor": 0.5166666666666666,
+      "taxa_alerta": 0.38133333333333336,
+      "taxa_alerta_sombra_v1": null,
+      "rotulos_disponiveis": 1500,
+      "rotulos_cobertura": 1.0,
+      "estado_rotulos": "maduro",
+      "desempenho": {
+        "vp": 100,
+        "fp": 472,
+        "fn": 21,
+        "vn": 907,
+        "precisao": 0.17482517482517482,
+        "recall": 0.8264462809917356,
+        "custo_ilustrativo": 12330
+      },
+      "fallback_v1_mesmas_linhas": null,
+      "cenario": "deriva_sem_regressao",
+      "acao_sugerida": "investigar_deriva_sem_evidencia_de_piora"
+    },
+    {
+      "dia": 14,
+      "release": "v1",
+      "eventos": 1500,
+      "falhas_contrato": {
+        "risco_ausente": 14,
+        "risco_invalido": 16
+      },
+      "roteadas_revisao": 30,
+      "linhas_validas": 1470,
+      "tv_valor": 0.002217687074829937,
+      "taxa_alerta": 0.38299319727891157,
+      "taxa_alerta_sombra_v1": null,
+      "rotulos_disponiveis": 1470,
+      "rotulos_cobertura": 1.0,
+      "estado_rotulos": "maduro",
+      "desempenho": {
+        "vp": 98,
+        "fp": 465,
+        "fn": 20,
+        "vn": 887,
+        "precisao": 0.17406749555950266,
+        "recall": 0.8305084745762712,
+        "custo_ilustrativo": 11975
+      },
+      "fallback_v1_mesmas_linhas": null,
+      "cenario": "quebra_contrato",
+      "acao_sugerida": "corrigir_pipeline_e_revisar_linhas_rejeitadas"
+    },
+    {
+      "dia": 21,
+      "release": "v2",
+      "eventos": 1500,
+      "falhas_contrato": {},
+      "roteadas_revisao": 0,
+      "linhas_validas": 1500,
+      "tv_valor": 0.0,
+      "taxa_alerta": 0.0,
+      "taxa_alerta_sombra_v1": 0.38133333333333336,
+      "rotulos_disponiveis": 1500,
+      "rotulos_cobertura": 1.0,
+      "estado_rotulos": "maduro",
+      "desempenho": {
+        "vp": 0,
+        "fp": 0,
+        "fn": 121,
+        "vn": 1379,
+        "precisao": null,
+        "recall": 0.0,
+        "custo_ilustrativo": 30250
+      },
+      "fallback_v1_mesmas_linhas": {
+        "vp": 100,
+        "fp": 472,
+        "fn": 21,
+        "vn": 907,
+        "precisao": 0.17482517482517482,
+        "recall": 0.8264462809917356,
+        "custo_ilustrativo": 12330
+      },
+      "cenario": "regressao_release",
+      "acao_sugerida": "candidato_a_rollback_validar_fallback"
+    },
+    {
+      "dia": 28,
+      "release": "v1",
+      "eventos": 1500,
+      "falhas_contrato": {},
+      "roteadas_revisao": 0,
+      "linhas_validas": 1500,
+      "tv_valor": 0.0,
+      "taxa_alerta": 0.38133333333333336,
+      "taxa_alerta_sombra_v1": null,
+      "rotulos_disponiveis": 1500,
+      "rotulos_cobertura": 1.0,
+      "estado_rotulos": "maduro",
+      "desempenho": {
+        "vp": 7,
+        "fp": 565,
+        "fn": 116,
+        "vn": 812,
+        "precisao": 0.012237762237762238,
+        "recall": 0.056910569105691054,
+        "custo_ilustrativo": 37475
+      },
+      "fallback_v1_mesmas_linhas": null,
+      "cenario": "mudanca_1",
+      "acao_sugerida": "investigar_queda"
+    },
+    {
+      "dia": 35,
+      "release": "v1",
+      "eventos": 1500,
+      "falhas_contrato": {},
+      "roteadas_revisao": 0,
+      "linhas_validas": 1500,
+      "tv_valor": 0.0,
+      "taxa_alerta": 0.38133333333333336,
+      "taxa_alerta_sombra_v1": null,
+      "rotulos_disponiveis": 1500,
+      "rotulos_cobertura": 1.0,
+      "estado_rotulos": "maduro",
+      "desempenho": {
+        "vp": 7,
+        "fp": 565,
+        "fn": 116,
+        "vn": 812,
+        "precisao": 0.012237762237762238,
+        "recall": 0.056910569105691054,
+        "custo_ilustrativo": 37475
+      },
+      "fallback_v1_mesmas_linhas": null,
+      "cenario": "mudanca_2",
+      "acao_sugerida": "candidato_a_retreino_com_validacao_temporal"
+    }
+  ]
+}

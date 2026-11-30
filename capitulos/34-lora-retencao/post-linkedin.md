@@ -7,6 +7,6 @@ No teste, LoRA só com a tarefa nova acertou 100,0% nela, mas a antiga caiu para
 No artigo, mostro onde entram as matrizes A e B, como conferir se a base ficou intacta e quando vale usar replay ou ligar o adaptador só para a tarefa certa.
 
 Código: https://github.com/vanedaltro/ml_rl_robotics/tree/main/capitulos/34-lora-retencao
-Artigo: [inserir link do LinkedIn após publicar]
+Artigo: https://www.linkedin.com/pulse/lora-na-pr%25C3%25A1tica-como-ensinar-uma-tarefa-nova-sem-o-santos-daltro-bhojf/
 
 #LoRA #FineTuning #PyTorch #MachineLearning #Transformers

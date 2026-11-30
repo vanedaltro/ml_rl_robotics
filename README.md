@@ -63,6 +63,6 @@ A [trilha de Reinforcement Learning](rl-em-5-minutos/) reúne 15 laboratórios e
 | 31 | [Do modelo treinado à API: antifraude e churn](capitulos/31-modelo-api/) | [Artigo](https://www.linkedin.com/pulse/do-modelo-treinado-%C3%A0-api-antifraude-em-python-e-rust-santos-daltro-jfcnf/) · [Post](https://lnkd.in/p/dcEPqDXt) |
 | 32 | [Mini Transformer ternário: float, STE e treino direto](capitulos/32-transformer-ternario/) | [Artigo](https://www.linkedin.com/pulse/um-transformer-consegue-aprender-s%25C3%25B3-com-1-0-e-santos-daltro-uhfkf/) · [Post](https://lnkd.in/p/dyJM_Ca8) |
 | 33 | [Limiar de treino ternário: fixo ou adaptativo?](capitulos/33-limiares-ternarios/) | [Experimento e resultados](capitulos/33-limiares-ternarios/README.md) |
-| 34 | [LoRA em PyTorch: adaptação e retenção](capitulos/34-lora-retencao/) | [Artigo ilustrado no repositório](capitulos/34-lora-retencao/artigo.md) |
+| 34 | [LoRA em PyTorch: adaptação e retenção](capitulos/34-lora-retencao/) | [Artigo](https://www.linkedin.com/pulse/lora-na-pr%25C3%25A1tica-como-ensinar-uma-tarefa-nova-sem-o-santos-daltro-bhojf/) · [Post](https://lnkd.in/p/dtZecDCw) |
 
 Resultados de laboratórios sintéticos e tempos de execução dependem da configuração e não são métricas de produção. O repositório não inclui bases externas. Os pesos do carrinho-pêndulo são a exceção documentada no episódio 8. Veja a [licença MIT](LICENSE) para o código; datasets de terceiros têm condições próprias.

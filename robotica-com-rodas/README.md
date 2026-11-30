@@ -56,6 +56,8 @@ Cada laboratório traz outras experiências no seu README. Execute os comandos a
 
 [JAX na prática](10-jax/): gradientes por exemplo, integração de EDOs e rollouts diferenciáveis em lote no carrinho-pêndulo. Inclui comparação de gradientes com PyTorch.
 
+[Sensores incompletos e memória](11-sensores-memoria/): mesmo LQR, quatro fontes de informação e avaliação pareada no MuJoCo.
+
 ## Do modelo ao controle
 
 ```text

@@ -100,3 +100,5 @@ BitBop. O relatório original usa outra arquitetura, dados e orçamento.
 
 - [Artigo ilustrado](artigo.md) e [rascunho do post](post-linkedin.md).
 - [Resultados das nove execuções](resultados.json), com métricas por semente.
+
+- [Continuação: limiar fixo original, adaptativo e fixo baixo](../33-limiares-ternarios/) (18 treinos pareados).

@@ -58,6 +58,6 @@ A [trilha de Reinforcement Learning](rl-em-5-minutos/) reúne 15 laboratórios e
 | 27 | [Matemática do backpropagation em NumPy](capitulos/27-matematica-backpropagation/) | [LinkedIn](https://www.linkedin.com/pulse/do-s%C3%ADmbolo-ao-c%C3%B3digo-matem%C3%A1tica-backpropagation-antes-santos-daltro-wesbe/) |
 
 | 28 | [ML clássico: regressão logística, boosting e MLP para fraude sintética](capitulos/28-ml-classico-fraude/) | [Artigo](https://www.linkedin.com/pulse/fraude-em-dados-tabulares-regress%C3%A3o-log%C3%ADstica-ou-mlp-santos-daltro-lbijf/) · [Post](https://www.linkedin.com/feed/update/urn:li:activity:7533016970691174400/) |
-| 29 | [Qualidade dos dados e monitoramento de ML em produção](capitulos/29-monitoramento-producao/) | A publicar |
+| 29 | [Qualidade dos dados e monitoramento de ML em produção](capitulos/29-monitoramento-producao/) | [Artigo](https://www.linkedin.com/pulse/monitoramento-de-ml-em-produ%C3%A7%C3%A3o-quando-investigar-ou-santos-daltro-il10f/) · [Post](https://www.linkedin.com/feed/update/urn:li:ugcPost:7533125744835870720/) |
 
 Resultados de laboratórios sintéticos e tempos de execução dependem da configuração e não são métricas de produção. O repositório não inclui bases externas. Os pesos do carrinho-pêndulo são a exceção documentada no episódio 8. Veja a [licença MIT](LICENSE) para o código; datasets de terceiros têm condições próprias.

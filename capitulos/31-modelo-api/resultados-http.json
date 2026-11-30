@@ -1,0 +1,84 @@
+{
+  "ambiente": {
+    "sistema": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "cpu": "AMD EPYC 9V74 80-Core Processor",
+    "python": "3.12.14",
+    "cpu_logicas_visiveis": 9
+  },
+  "protocolo": {
+    "transporte": "HTTP keep-alive, loopback, cliente síncrono, sem concorrência",
+    "rodadas": 4,
+    "aquecimento_por_rodada": 100,
+    "inclui": "HTTP + leitura da resposta; excluso parse JSON da resposta"
+  },
+  "apis": {
+    "FastAPI": {
+      "casos": 4000,
+      "decisoes_coincidentes": 4000,
+      "erro_maximo_score": 1.1102230246251565e-16,
+      "invalidos_422": 11,
+      "n_por_rodada": 1500,
+      "latencia_por_rodada_ms": [
+        {
+          "p50": 0.683392,
+          "p95": 0.900009,
+          "p99": 1.17226
+        },
+        {
+          "p50": 0.678165,
+          "p95": 0.9069,
+          "p99": 1.203298
+        },
+        {
+          "p50": 0.68237,
+          "p95": 0.915433,
+          "p99": 1.173863
+        },
+        {
+          "p50": 0.684474,
+          "p95": 0.946599,
+          "p99": 1.301556
+        }
+      ],
+      "latencia_agregada_ms": {
+        "p50": 0.682371,
+        "p95": 0.91343,
+        "p99": 1.219562
+      }
+    },
+    "Axum": {
+      "casos": 4000,
+      "decisoes_coincidentes": 4000,
+      "erro_maximo_score": 1.1102230246251565e-16,
+      "invalidos_422": 11,
+      "n_por_rodada": 1500,
+      "latencia_por_rodada_ms": [
+        {
+          "p50": 0.322657,
+          "p95": 0.534247,
+          "p99": 0.689902
+        },
+        {
+          "p50": 0.324771,
+          "p95": 0.515899,
+          "p99": 0.767008
+        },
+        {
+          "p50": 0.327425,
+          "p95": 0.52312,
+          "p99": 0.718866
+        },
+        {
+          "p50": 0.323929,
+          "p95": 0.480215,
+          "p99": 0.603942
+        }
+      ],
+      "latencia_agregada_ms": {
+        "p50": 0.32489,
+        "p95": 0.513576,
+        "p99": 0.715361
+      }
+    }
+  }
+}

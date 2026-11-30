@@ -1,0 +1,171 @@
+{
+  "seed": 42,
+  "dias_horizonte": 30,
+  "meses": {
+    "treino": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "validacao": [
+      7,
+      8
+    ],
+    "teste": [
+      10,
+      11,
+      12
+    ]
+  },
+  "n": {
+    "treino": 30000,
+    "validacao": 12000,
+    "teste": 18000,
+    "controles_teste": 9103
+  },
+  "churn_controles_teste": 0.10469076128748764,
+  "roc_auc_teste_controles": 0.7444060409813376,
+  "average_precision_teste_controles": 0.29730026743144883,
+  "brier_teste_controles": 0.08486772854712885,
+  "premissas_simuladas": {
+    "margem_por_cancelamento_evitado": 180.0,
+    "custo_por_oferta": 12.0
+  },
+  "validacao_aleatorizada": [
+    {
+      "fracao_nominal": 0.0,
+      "limiar": null,
+      "economia_itt_estimada": 0.0
+    },
+    {
+      "fracao_nominal": 0.1,
+      "limiar": 0.18724244902761705,
+      "economia_itt_estimada": 20160.0
+    },
+    {
+      "fracao_nominal": 0.2,
+      "limiar": 0.12689705535582557,
+      "economia_itt_estimada": 23400.0
+    },
+    {
+      "fracao_nominal": 0.3,
+      "limiar": 0.09619030131754103,
+      "economia_itt_estimada": 20520.0
+    },
+    {
+      "fracao_nominal": 0.4,
+      "limiar": 0.0758028496734988,
+      "economia_itt_estimada": 18000.0
+    }
+  ],
+  "escolha": {
+    "fracao_nominal": 0.2,
+    "limiar": 0.12689705535582557,
+    "economia_itt_estimada": 23400.0
+  },
+  "politicas_teste": {
+    "nenhuma": {
+      "ofertas": 0,
+      "evitados_esperados": 0.0,
+      "margem_preservada": 0.0,
+      "custo_total": 0.0,
+      "economia_liquida": 0.0,
+      "roi": null,
+      "custo_equilibrio_por_oferta": null
+    },
+    "todas": {
+      "ofertas": 18000,
+      "evitados_esperados": 765.1251327630091,
+      "margem_preservada": 137722.52389734163,
+      "custo_total": 216000.0,
+      "economia_liquida": -78277.47610265837,
+      "roi": -0.3623957226974925,
+      "custo_equilibrio_por_oferta": 7.65125132763009
+    },
+    "aleatoria_mesma_verba": {
+      "ofertas": 3762,
+      "evitados_esperados": 159.91115274746886,
+      "margem_preservada": 28784.007494544396,
+      "custo_total": 45144.0,
+      "economia_liquida": -16359.992505455604,
+      "roi": -0.36239572269749254,
+      "custo_equilibrio_por_oferta": 7.6512513276300895
+    },
+    "segmentada": {
+      "ofertas": 3762,
+      "evitados_esperados": 417.22948584783,
+      "margem_preservada": 75101.3074526094,
+      "custo_total": 45144.0,
+      "economia_liquida": 29957.3074526094,
+      "roi": 0.6635944411795455,
+      "custo_equilibrio_por_oferta": 19.963133294154545
+    }
+  },
+  "segmentada_estimativa_itt_teste": 47736.0,
+  "sensibilidade_segmentada": [
+    {
+      "margem": 100,
+      "custo": 12,
+      "multiplicador_efeito": 1,
+      "economia_liquida": -3421.051415217
+    },
+    {
+      "margem": 180,
+      "custo": 8,
+      "multiplicador_efeito": 1,
+      "economia_liquida": 45005.3074526094
+    },
+    {
+      "margem": 180,
+      "custo": 16,
+      "multiplicador_efeito": 1,
+      "economia_liquida": 14909.307452609399
+    },
+    {
+      "margem": 180,
+      "custo": 12,
+      "multiplicador_efeito": 0.5,
+      "economia_liquida": -7593.346273695301
+    },
+    {
+      "margem": 180,
+      "custo": 12,
+      "multiplicador_efeito": 0,
+      "economia_liquida": -45144.0
+    }
+  ],
+  "artefato_logistico": {
+    "features": [
+      "months_active",
+      "weekly_sessions",
+      "tickets_30d",
+      "late_payments_90d",
+      "price_increase_pct"
+    ],
+    "mean": [
+      36.3137,
+      4.804,
+      0.6504,
+      0.3286,
+      3.1126666666666667
+    ],
+    "scale": [
+      20.839084088398444,
+      2.2028278794919385,
+      0.8098846666861634,
+      0.5387226002314608,
+      4.989619847465274
+    ],
+    "weights": [
+      -0.5099648788494979,
+      -0.4402937365926305,
+      0.34656065589276364,
+      0.3380006508164756,
+      0.42823780745002477
+    ],
+    "intercept": -2.7545382581866007,
+    "campaign_threshold": 0.12689705535582557
+  }
+}

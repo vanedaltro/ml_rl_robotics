@@ -1,0 +1,844 @@
+{
+  "config": {
+    "seeds": [
+      11,
+      23,
+      37
+    ],
+    "base_passos": 250,
+    "ft_passos": 180,
+    "batch": 64,
+    "replay_batch": 16,
+    "rank": 4,
+    "alpha": 8,
+    "base_lr": 0.003,
+    "ft_lr": 0.003,
+    "largura": 32,
+    "heads": 4,
+    "blocos": 2,
+    "threads": 2,
+    "smoke": false
+  },
+  "split_tuplas": [
+    8000,
+    1000,
+    1000
+  ],
+  "split_seed": 2026,
+  "versoes": {
+    "torch": "2.15.0+cpu",
+    "python": "3.12.14",
+    "cpu": "x86_64"
+  },
+  "execucoes": [
+    {
+      "modo": "base",
+      "passos": 250,
+      "base_hash": "e613f3994eddf8c6a702dbc92826e33bf73fb9279fde4a0f002f174bab44eabe",
+      "parametros_treinaveis": 17792,
+      "parametros_totais": 17792,
+      "exemplos_novos": 0,
+      "exemplos_antigos": 16000,
+      "validacao": {
+        "antiga": {
+          "acertos": 1000,
+          "total": 1000,
+          "exact_match": 1.0,
+          "loss_media": 0.003942310959100723
+        },
+        "nova": {
+          "acertos": 118,
+          "total": 1000,
+          "exact_match": 0.118,
+          "loss_media": 6.822617614746094
+        }
+      },
+      "teste": {
+        "antiga": {
+          "acertos": 1000,
+          "total": 1000,
+          "exact_match": 1.0,
+          "loss_media": 0.003926114290952683
+        },
+        "nova": {
+          "acertos": 95,
+          "total": 1000,
+          "exact_match": 0.095,
+          "loss_media": 7.071368041992187
+        }
+      },
+      "seed": 11,
+      "esquecimento_pp": 0.0
+    },
+    {
+      "modo": "full",
+      "passos": 180,
+      "base_hash": "0fd77a22a1f1903df9e35da601d829292d64bd8fb75292d145368a8787f58cab",
+      "pesos_base_iguais": false,
+      "parametros_treinaveis": 17792,
+      "parametros_totais": 17792,
+      "exemplos_novos": 11520,
+      "exemplos_antigos": 0,
+      "validacao": {
+        "antiga": {
+          "acertos": 118,
+          "total": 1000,
+          "exact_match": 0.118,
+          "loss_media": 6.586972717285156
+        },
+        "nova": {
+          "acertos": 1000,
+          "total": 1000,
+          "exact_match": 1.0,
+          "loss_media": 0.007239904999732971
+        }
+      },
+      "teste": {
+        "antiga": {
+          "acertos": 95,
+          "total": 1000,
+          "exact_match": 0.095,
+          "loss_media": 6.799460998535157
+        },
+        "nova": {
+          "acertos": 1000,
+          "total": 1000,
+          "exact_match": 1.0,
+          "loss_media": 0.007238938629627227
+        }
+      },
+      "seed": 11,
+      "esquecimento_pp": 90.5
+    },
+    {
+      "modo": "lora",
+      "passos": 180,
+      "base_hash": "e613f3994eddf8c6a702dbc92826e33bf73fb9279fde4a0f002f174bab44eabe",
+      "pesos_base_iguais": true,
+      "parametros_treinaveis": 1024,
+      "parametros_totais": 18816,
+      "exemplos_novos": 11520,
+      "exemplos_antigos": 0,
+      "validacao": {
+        "antiga": {
+          "acertos": 144,
+          "total": 1000,
+          "exact_match": 0.144,
+          "loss_media": 4.4948695983886715
+        },
+        "nova": {
+          "acertos": 1000,
+          "total": 1000,
+          "exact_match": 1.0,
+          "loss_media": 0.04419083166122437
+        }
+      },
+      "teste": {
+        "antiga": {
+          "acertos": 112,
+          "total": 1000,
+          "exact_match": 0.112,
+          "loss_media": 4.763240264892578
+        },
+        "nova": {
+          "acertos": 1000,
+          "total": 1000,
+          "exact_match": 1.0,
+          "loss_media": 0.04368277359008789
+        }
+      },
+      "seed": 11,
+      "esquecimento_pp": 88.8
+    },
+    {
+      "modo": "lora_off",
+      "passos": 180,
+      "base_hash": "e613f3994eddf8c6a702dbc92826e33bf73fb9279fde4a0f002f174bab44eabe",
+      "pesos_base_iguais": true,
+      "parametros_treinaveis": 1024,
+      "parametros_totais": 18816,
+      "exemplos_novos": 11520,
+      "exemplos_antigos": 0,
+      "logits_off_iguais_bit_a_bit": true,
+      "validacao": {
+        "antiga": {
+          "acertos": 1000,
+          "total": 1000,
+          "exact_match": 1.0,
+          "loss_media": 0.003942310959100723
+        },
+        "nova": {
+          "acertos": 118,
+          "total": 1000,
+          "exact_match": 0.118,
+          "loss_media": 6.822617614746094
+        }
+      },
+      "teste": {
+        "antiga": {
+          "acertos": 1000,
+          "total": 1000,
+          "exact_match": 1.0,
+          "loss_media": 0.003926114290952683
+        },
+        "nova": {
+          "acertos": 95,
+          "total": 1000,
+          "exact_match": 0.095,
+          "loss_media": 7.071368041992187
+        }
+      },
+      "seed": 11,
+      "esquecimento_pp": 0.0
+    },
+    {
+      "modo": "lora_replay",
+      "passos": 180,
+      "base_hash": "e613f3994eddf8c6a702dbc92826e33bf73fb9279fde4a0f002f174bab44eabe",
+      "pesos_base_iguais": true,
+      "parametros_treinaveis": 1024,
+      "parametros_totais": 18816,
+      "exemplos_novos": 11520,
+      "exemplos_antigos": 2880,
+      "validacao": {
+        "antiga": {
+          "acertos": 903,
+          "total": 1000,
+          "exact_match": 0.903,
+          "loss_media": 0.3096972827911377
+        },
+        "nova": {
+          "acertos": 959,
+          "total": 1000,
+          "exact_match": 0.959,
+          "loss_media": 0.2604573097229004
+        }
+      },
+      "teste": {
+        "antiga": {
+          "acertos": 909,
+          "total": 1000,
+          "exact_match": 0.909,
+          "loss_media": 0.2958371353149414
+        },
+        "nova": {
+          "acertos": 949,
+          "total": 1000,
+          "exact_match": 0.949,
+          "loss_media": 0.2674783763885498
+        }
+      },
+      "seed": 11,
+      "esquecimento_pp": 9.099999999999998
+    },
+    {
+      "modo": "lora_replay_off",
+      "passos": 180,
+      "base_hash": "e613f3994eddf8c6a702dbc92826e33bf73fb9279fde4a0f002f174bab44eabe",
+      "pesos_base_iguais": true,
+      "parametros_treinaveis": 1024,
+      "parametros_totais": 18816,
+      "exemplos_novos": 11520,
+      "exemplos_antigos": 2880,
+      "logits_off_iguais_bit_a_bit": true,
+      "validacao": {
+        "antiga": {
+          "acertos": 1000,
+          "total": 1000,
+          "exact_match": 1.0,
+          "loss_media": 0.003942310959100723
+        },
+        "nova": {
+          "acertos": 118,
+          "total": 1000,
+          "exact_match": 0.118,
+          "loss_media": 6.822617614746094
+        }
+      },
+      "teste": {
+        "antiga": {
+          "acertos": 1000,
+          "total": 1000,
+          "exact_match": 1.0,
+          "loss_media": 0.003926114290952683
+        },
+        "nova": {
+          "acertos": 95,
+          "total": 1000,
+          "exact_match": 0.095,
+          "loss_media": 7.071368041992187
+        }
+      },
+      "seed": 11,
+      "esquecimento_pp": 0.0
+    },
+    {
+      "modo": "base",
+      "passos": 250,
+      "base_hash": "019d9f5ead25142dc25e8a3cd674367ddfaae3e1b2c7af203105e41c8d4e87ee",
+      "parametros_treinaveis": 17792,
+      "parametros_totais": 17792,
+      "exemplos_novos": 0,
+      "exemplos_antigos": 16000,
+      "validacao": {
+        "antiga": {
+          "acertos": 1000,
+          "total": 1000,
+          "exact_match": 1.0,
+          "loss_media": 0.0036615909039974213
+        },
+        "nova": {
+          "acertos": 118,
+          "total": 1000,
+          "exact_match": 0.118,
+          "loss_media": 7.001225891113282
+        }
+      },
+      "teste": {
+        "antiga": {
+          "acertos": 1000,
+          "total": 1000,
+          "exact_match": 1.0,
+          "loss_media": 0.003647024363279343
+        },
+        "nova": {
+          "acertos": 95,
+          "total": 1000,
+          "exact_match": 0.095,
+          "loss_media": 7.109264953613281
+        }
+      },
+      "seed": 23,
+      "esquecimento_pp": 0.0
+    },
+    {
+      "modo": "full",
+      "passos": 180,
+      "base_hash": "0e9ec9a90b6cef17f9cdf06e49f596e0584d2b87bbdbac198aab68d6406afdc1",
+      "pesos_base_iguais": false,
+      "parametros_treinaveis": 17792,
+      "parametros_totais": 17792,
+      "exemplos_novos": 11520,
+      "exemplos_antigos": 0,
+      "validacao": {
+        "antiga": {
+          "acertos": 118,
+          "total": 1000,
+          "exact_match": 0.118,
+          "loss_media": 6.625831481933594
+        },
+        "nova": {
+          "acertos": 1000,
+          "total": 1000,
+          "exact_match": 1.0,
+          "loss_media": 0.006595284283161164
+        }
+      },
+      "teste": {
+        "antiga": {
+          "acertos": 95,
+          "total": 1000,
+          "exact_match": 0.095,
+          "loss_media": 6.780986328125
+        },
+        "nova": {
+          "acertos": 1000,
+          "total": 1000,
+          "exact_match": 1.0,
+          "loss_media": 0.0066705201268196105
+        }
+      },
+      "seed": 23,
+      "esquecimento_pp": 90.5
+    },
+    {
+      "modo": "lora",
+      "passos": 180,
+      "base_hash": "019d9f5ead25142dc25e8a3cd674367ddfaae3e1b2c7af203105e41c8d4e87ee",
+      "pesos_base_iguais": true,
+      "parametros_treinaveis": 1024,
+      "parametros_totais": 18816,
+      "exemplos_novos": 11520,
+      "exemplos_antigos": 0,
+      "validacao": {
+        "antiga": {
+          "acertos": 118,
+          "total": 1000,
+          "exact_match": 0.118,
+          "loss_media": 5.495368530273438
+        },
+        "nova": {
+          "acertos": 1000,
+          "total": 1000,
+          "exact_match": 1.0,
+          "loss_media": 0.029736380577087402
+        }
+      },
+      "teste": {
+        "antiga": {
+          "acertos": 95,
+          "total": 1000,
+          "exact_match": 0.095,
+          "loss_media": 5.535767272949219
+        },
+        "nova": {
+          "acertos": 1000,
+          "total": 1000,
+          "exact_match": 1.0,
+          "loss_media": 0.028870671272277833
+        }
+      },
+      "seed": 23,
+      "esquecimento_pp": 90.5
+    },
+    {
+      "modo": "lora_off",
+      "passos": 180,
+      "base_hash": "019d9f5ead25142dc25e8a3cd674367ddfaae3e1b2c7af203105e41c8d4e87ee",
+      "pesos_base_iguais": true,
+      "parametros_treinaveis": 1024,
+      "parametros_totais": 18816,
+      "exemplos_novos": 11520,
+      "exemplos_antigos": 0,
+      "logits_off_iguais_bit_a_bit": true,
+      "validacao": {
+        "antiga": {
+          "acertos": 1000,
+          "total": 1000,
+          "exact_match": 1.0,
+          "loss_media": 0.0036615909039974213
+        },
+        "nova": {
+          "acertos": 118,
+          "total": 1000,
+          "exact_match": 0.118,
+          "loss_media": 7.001225891113282
+        }
+      },
+      "teste": {
+        "antiga": {
+          "acertos": 1000,
+          "total": 1000,
+          "exact_match": 1.0,
+          "loss_media": 0.003647024363279343
+        },
+        "nova": {
+          "acertos": 95,
+          "total": 1000,
+          "exact_match": 0.095,
+          "loss_media": 7.109264953613281
+        }
+      },
+      "seed": 23,
+      "esquecimento_pp": 0.0
+    },
+    {
+      "modo": "lora_replay",
+      "passos": 180,
+      "base_hash": "019d9f5ead25142dc25e8a3cd674367ddfaae3e1b2c7af203105e41c8d4e87ee",
+      "pesos_base_iguais": true,
+      "parametros_treinaveis": 1024,
+      "parametros_totais": 18816,
+      "exemplos_novos": 11520,
+      "exemplos_antigos": 2880,
+      "validacao": {
+        "antiga": {
+          "acertos": 900,
+          "total": 1000,
+          "exact_match": 0.9,
+          "loss_media": 0.42074492263793944
+        },
+        "nova": {
+          "acertos": 1000,
+          "total": 1000,
+          "exact_match": 1.0,
+          "loss_media": 0.12305574989318847
+        }
+      },
+      "teste": {
+        "antiga": {
+          "acertos": 887,
+          "total": 1000,
+          "exact_match": 0.887,
+          "loss_media": 0.44230488204956053
+        },
+        "nova": {
+          "acertos": 1000,
+          "total": 1000,
+          "exact_match": 1.0,
+          "loss_media": 0.12137199306488038
+        }
+      },
+      "seed": 23,
+      "esquecimento_pp": 11.299999999999999
+    },
+    {
+      "modo": "lora_replay_off",
+      "passos": 180,
+      "base_hash": "019d9f5ead25142dc25e8a3cd674367ddfaae3e1b2c7af203105e41c8d4e87ee",
+      "pesos_base_iguais": true,
+      "parametros_treinaveis": 1024,
+      "parametros_totais": 18816,
+      "exemplos_novos": 11520,
+      "exemplos_antigos": 2880,
+      "logits_off_iguais_bit_a_bit": true,
+      "validacao": {
+        "antiga": {
+          "acertos": 1000,
+          "total": 1000,
+          "exact_match": 1.0,
+          "loss_media": 0.0036615909039974213
+        },
+        "nova": {
+          "acertos": 118,
+          "total": 1000,
+          "exact_match": 0.118,
+          "loss_media": 7.001225891113282
+        }
+      },
+      "teste": {
+        "antiga": {
+          "acertos": 1000,
+          "total": 1000,
+          "exact_match": 1.0,
+          "loss_media": 0.003647024363279343
+        },
+        "nova": {
+          "acertos": 95,
+          "total": 1000,
+          "exact_match": 0.095,
+          "loss_media": 7.109264953613281
+        }
+      },
+      "seed": 23,
+      "esquecimento_pp": 0.0
+    },
+    {
+      "modo": "base",
+      "passos": 250,
+      "base_hash": "cf80ed6e2e1c9dcb64e01a94a342c68367a7e683e5ee06e8b83409f342afd18b",
+      "parametros_treinaveis": 17792,
+      "parametros_totais": 17792,
+      "exemplos_novos": 0,
+      "exemplos_antigos": 16000,
+      "validacao": {
+        "antiga": {
+          "acertos": 1000,
+          "total": 1000,
+          "exact_match": 1.0,
+          "loss_media": 0.0029397078454494476
+        },
+        "nova": {
+          "acertos": 118,
+          "total": 1000,
+          "exact_match": 0.118,
+          "loss_media": 6.968544677734375
+        }
+      },
+      "teste": {
+        "antiga": {
+          "acertos": 1000,
+          "total": 1000,
+          "exact_match": 1.0,
+          "loss_media": 0.002949583262205124
+        },
+        "nova": {
+          "acertos": 95,
+          "total": 1000,
+          "exact_match": 0.095,
+          "loss_media": 7.136038391113281
+        }
+      },
+      "seed": 37,
+      "esquecimento_pp": 0.0
+    },
+    {
+      "modo": "full",
+      "passos": 180,
+      "base_hash": "ca7965cf3a4ca088f6559d98cffd13f0b16ac2cb8edc232edb29ca6b94458f96",
+      "pesos_base_iguais": false,
+      "parametros_treinaveis": 17792,
+      "parametros_totais": 17792,
+      "exemplos_novos": 11520,
+      "exemplos_antigos": 0,
+      "validacao": {
+        "antiga": {
+          "acertos": 118,
+          "total": 1000,
+          "exact_match": 0.118,
+          "loss_media": 5.742300048828125
+        },
+        "nova": {
+          "acertos": 1000,
+          "total": 1000,
+          "exact_match": 1.0,
+          "loss_media": 0.006135057985782623
+        }
+      },
+      "teste": {
+        "antiga": {
+          "acertos": 95,
+          "total": 1000,
+          "exact_match": 0.095,
+          "loss_media": 5.938818237304687
+        },
+        "nova": {
+          "acertos": 1000,
+          "total": 1000,
+          "exact_match": 1.0,
+          "loss_media": 0.006158333659172058
+        }
+      },
+      "seed": 37,
+      "esquecimento_pp": 90.5
+    },
+    {
+      "modo": "lora",
+      "passos": 180,
+      "base_hash": "cf80ed6e2e1c9dcb64e01a94a342c68367a7e683e5ee06e8b83409f342afd18b",
+      "pesos_base_iguais": true,
+      "parametros_treinaveis": 1024,
+      "parametros_totais": 18816,
+      "exemplos_novos": 11520,
+      "exemplos_antigos": 0,
+      "validacao": {
+        "antiga": {
+          "acertos": 216,
+          "total": 1000,
+          "exact_match": 0.216,
+          "loss_media": 3.544214385986328
+        },
+        "nova": {
+          "acertos": 1000,
+          "total": 1000,
+          "exact_match": 1.0,
+          "loss_media": 0.02745460319519043
+        }
+      },
+      "teste": {
+        "antiga": {
+          "acertos": 193,
+          "total": 1000,
+          "exact_match": 0.193,
+          "loss_media": 3.610187286376953
+        },
+        "nova": {
+          "acertos": 1000,
+          "total": 1000,
+          "exact_match": 1.0,
+          "loss_media": 0.02945469379425049
+        }
+      },
+      "seed": 37,
+      "esquecimento_pp": 80.69999999999999
+    },
+    {
+      "modo": "lora_off",
+      "passos": 180,
+      "base_hash": "cf80ed6e2e1c9dcb64e01a94a342c68367a7e683e5ee06e8b83409f342afd18b",
+      "pesos_base_iguais": true,
+      "parametros_treinaveis": 1024,
+      "parametros_totais": 18816,
+      "exemplos_novos": 11520,
+      "exemplos_antigos": 0,
+      "logits_off_iguais_bit_a_bit": true,
+      "validacao": {
+        "antiga": {
+          "acertos": 1000,
+          "total": 1000,
+          "exact_match": 1.0,
+          "loss_media": 0.0029397078454494476
+        },
+        "nova": {
+          "acertos": 118,
+          "total": 1000,
+          "exact_match": 0.118,
+          "loss_media": 6.968544677734375
+        }
+      },
+      "teste": {
+        "antiga": {
+          "acertos": 1000,
+          "total": 1000,
+          "exact_match": 1.0,
+          "loss_media": 0.002949583262205124
+        },
+        "nova": {
+          "acertos": 95,
+          "total": 1000,
+          "exact_match": 0.095,
+          "loss_media": 7.136038391113281
+        }
+      },
+      "seed": 37,
+      "esquecimento_pp": 0.0
+    },
+    {
+      "modo": "lora_replay",
+      "passos": 180,
+      "base_hash": "cf80ed6e2e1c9dcb64e01a94a342c68367a7e683e5ee06e8b83409f342afd18b",
+      "pesos_base_iguais": true,
+      "parametros_treinaveis": 1024,
+      "parametros_totais": 18816,
+      "exemplos_novos": 11520,
+      "exemplos_antigos": 2880,
+      "validacao": {
+        "antiga": {
+          "acertos": 994,
+          "total": 1000,
+          "exact_match": 0.994,
+          "loss_media": 0.05230546808242798
+        },
+        "nova": {
+          "acertos": 1000,
+          "total": 1000,
+          "exact_match": 1.0,
+          "loss_media": 0.04107496356964111
+        }
+      },
+      "teste": {
+        "antiga": {
+          "acertos": 994,
+          "total": 1000,
+          "exact_match": 0.994,
+          "loss_media": 0.05397882747650146
+        },
+        "nova": {
+          "acertos": 1000,
+          "total": 1000,
+          "exact_match": 1.0,
+          "loss_media": 0.04134667444229126
+        }
+      },
+      "seed": 37,
+      "esquecimento_pp": 0.6000000000000005
+    },
+    {
+      "modo": "lora_replay_off",
+      "passos": 180,
+      "base_hash": "cf80ed6e2e1c9dcb64e01a94a342c68367a7e683e5ee06e8b83409f342afd18b",
+      "pesos_base_iguais": true,
+      "parametros_treinaveis": 1024,
+      "parametros_totais": 18816,
+      "exemplos_novos": 11520,
+      "exemplos_antigos": 2880,
+      "logits_off_iguais_bit_a_bit": true,
+      "validacao": {
+        "antiga": {
+          "acertos": 1000,
+          "total": 1000,
+          "exact_match": 1.0,
+          "loss_media": 0.0029397078454494476
+        },
+        "nova": {
+          "acertos": 118,
+          "total": 1000,
+          "exact_match": 0.118,
+          "loss_media": 6.968544677734375
+        }
+      },
+      "teste": {
+        "antiga": {
+          "acertos": 1000,
+          "total": 1000,
+          "exact_match": 1.0,
+          "loss_media": 0.002949583262205124
+        },
+        "nova": {
+          "acertos": 95,
+          "total": 1000,
+          "exact_match": 0.095,
+          "loss_media": 7.136038391113281
+        }
+      },
+      "seed": 37,
+      "esquecimento_pp": 0.0
+    }
+  ],
+  "resumo": {
+    "base": {
+      "antiga": {
+        "media": 1.0,
+        "dp_amostral": 0.0
+      },
+      "nova": {
+        "media": 0.095,
+        "dp_amostral": 0.0
+      },
+      "esquecimento_pp": {
+        "media": 0.0,
+        "dp_amostral": 0.0
+      }
+    },
+    "full": {
+      "antiga": {
+        "media": 0.095,
+        "dp_amostral": 0.0
+      },
+      "nova": {
+        "media": 1.0,
+        "dp_amostral": 0.0
+      },
+      "esquecimento_pp": {
+        "media": 90.5,
+        "dp_amostral": 0.0
+      }
+    },
+    "lora": {
+      "antiga": {
+        "media": 0.13333333333333333,
+        "dp_amostral": 0.05236729259120939
+      },
+      "nova": {
+        "media": 1.0,
+        "dp_amostral": 0.0
+      },
+      "esquecimento_pp": {
+        "media": 86.66666666666666,
+        "dp_amostral": 5.236729259120945
+      }
+    },
+    "lora_off": {
+      "antiga": {
+        "media": 1.0,
+        "dp_amostral": 0.0
+      },
+      "nova": {
+        "media": 0.095,
+        "dp_amostral": 0.0
+      },
+      "esquecimento_pp": {
+        "media": 0.0,
+        "dp_amostral": 0.0
+      }
+    },
+    "lora_replay": {
+      "antiga": {
+        "media": 0.93,
+        "dp_amostral": 0.05650663677834665
+      },
+      "nova": {
+        "media": 0.983,
+        "dp_amostral": 0.02944486372867094
+      },
+      "esquecimento_pp": {
+        "media": 6.999999999999999,
+        "dp_amostral": 5.6506636778346655
+      }
+    },
+    "lora_replay_off": {
+      "antiga": {
+        "media": 1.0,
+        "dp_amostral": 0.0
+      },
+      "nova": {
+        "media": 0.095,
+        "dp_amostral": 0.0
+      },
+      "esquecimento_pp": {
+        "media": 0.0,
+        "dp_amostral": 0.0
+      }
+    }
+  }
+}

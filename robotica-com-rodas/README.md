@@ -58,6 +58,8 @@ Cada laboratório traz outras experiências no seu README. Execute os comandos a
 
 [Sensores incompletos e memória](11-sensores-memoria/): mesmo LQR, quatro fontes de informação e avaliação pareada no MuJoCo. [Artigo](https://www.linkedin.com/pulse/o-rob%C3%B4-v%C3%AA-posi%C3%A7%C3%A3o-mas-n%C3%A3o-velocidade-duas-leituras-ou-santos-daltro-zpwdf/) · [Post](https://lnkd.in/p/dMXWNHUZ).
 
+[NVIDIA Warp na prática](12-nvidia-warp/): primeiro kernel, simulação em lote e validação numérica em CPU, com caminho CUDA opcional.
+
 ## Do modelo ao controle
 
 ```text

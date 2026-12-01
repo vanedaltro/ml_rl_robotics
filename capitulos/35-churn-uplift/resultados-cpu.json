@@ -1,0 +1,81 @@
+{
+  "seed": 42,
+  "cohort_sizes": {
+    "train": 40000,
+    "validation": 16000,
+    "test": 24000
+  },
+  "holdout_trial": {
+    "n": 24000,
+    "treatment_rate": 0.5033333333333333,
+    "churn_control": 0.18993288590604027,
+    "churn_treatment": 0.14362582781456953
+  },
+  "capacity_fraction": 0.2,
+  "margin_per_saved": 180.0,
+  "cost_per_offer": 12.0,
+  "validation_tuning": {
+    "tree_depth": 2,
+    "brier_observed": 0.11978187989156754
+  },
+  "policies": {
+    "none": {
+      "n_offers": 0,
+      "n_in_trial_treatment": 0,
+      "cost_total": 0.0,
+      "predicted_saved": 0.0,
+      "estimated_saved_aipw": 0.0,
+      "oracle_saved": 0.0,
+      "net_value_aipw": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "oracle_net_value": 0.0,
+      "roi_aipw": null
+    },
+    "risk": {
+      "n_offers": 4800,
+      "n_in_trial_treatment": 2435,
+      "cost_total": 57600.0,
+      "predicted_saved": 287.9228061584116,
+      "estimated_saved_aipw": 292.437893971256,
+      "oracle_saved": 322.8354822534801,
+      "net_value_aipw": -4961.1790851739115,
+      "ci95": [
+        -27468.11710853692,
+        17545.758938189094
+      ],
+      "oracle_net_value": 510.3868056264112,
+      "roi_aipw": -0.08613158133982485
+    },
+    "uplift": {
+      "n_offers": 4800,
+      "n_in_trial_treatment": 2414,
+      "cost_total": 57600.0,
+      "predicted_saved": 580.4550155421069,
+      "estimated_saved_aipw": 621.0972894888471,
+      "oracle_saved": 635.9775151079665,
+      "net_value_aipw": 54197.51210799249,
+      "ci95": [
+        36204.897774470766,
+        72190.1264415142
+      ],
+      "oracle_net_value": 56875.952719433975,
+      "roi_aipw": 0.9409290296526474
+    }
+  },
+  "uplift_minus_risk": {
+    "net_value_aipw": 59158.69119316639,
+    "ci95": [
+      36409.293098697555,
+      81908.08928763523
+    ],
+    "oracle_net_value": 56365.565913807564
+  },
+  "selection_overlap": {
+    "both": 1633,
+    "union": 7967,
+    "jaccard": 0.20497050332622066
+  }
+}

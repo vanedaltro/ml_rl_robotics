@@ -8,11 +8,13 @@ sem GPU, dados externos, MuJoCo ou hardware de robótica.
 
 ## Rodar
 
+Use Python 3.12 ou mais recente em uma versão com wheels para as dependências fixadas. No Mac Apple Silicon, use Python nativo `arm64` e macOS 14 ou posterior para o wheel de NumPy fixado. A reprodução abaixo foi testada com Python 3.12.
+
 ```bash
-python -m venv .venv
+python3.12 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
-python laboratorio.py --device cpu --saida resultados-cpu.json --benchmark 7
+python laboratorio.py --device cpu --saida resultados-locais.json --benchmark 7
 python -m unittest -v test_laboratorio.py
 ```
 
@@ -90,6 +92,10 @@ Não cronometra a coleta da trajetória. O valor é específico ao host,
 à configuração e à versão; **não é um speedup GPU**, uma medição de
 MuJoCo Warp, nem um teste da pilha completa de RL. Nenhuma GPU foi
 validada neste ambiente: **5 testes passaram em CPU, 1 foi pulado**.
+
+## Rodada verificada: CPU Apple Silicon
+
+Python 3.12.12 arm64, Warp 1.20.0 e NumPy 2.5.5 em ambiente virtual novo no macOS. Os cinco testes de CPU passaram e o teste CUDA foi pulado. O comando completo com 2.048 mundos reproduziu os erros da tabela acima com os mesmos parâmetros. Consulte [os resultados do Mac](resultados-mac.json).
 
 Referências oficiais: [Basics](https://nvidia.github.io/warp/stable/user_guide/basics.html),
 [Runtime](https://nvidia.github.io/warp/stable/user_guide/runtime.html) e

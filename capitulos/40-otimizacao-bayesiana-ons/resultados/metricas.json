@@ -1,0 +1,241 @@
+{
+  "sementes": [
+    11,
+    23,
+    42,
+    73,
+    101
+  ],
+  "candidatos": 144,
+  "grade": {
+    "learning_rate": [
+      0.025,
+      0.05,
+      0.1,
+      0.2
+    ],
+    "max_leaf_nodes": [
+      5,
+      9,
+      17,
+      33
+    ],
+    "min_samples_leaf": [
+      8,
+      16,
+      32
+    ],
+    "max_iter": [
+      75,
+      150,
+      300
+    ]
+  },
+  "orcamento": 12,
+  "aquecimento": 4,
+  "ajustes_por_busca": 36,
+  "ajustes_finais_por_busca": 1,
+  "ajustes_busca_total": 360,
+  "ajustes_finais_total": 10,
+  "cortes": [
+    "2025-04-01",
+    "2025-07-01",
+    "2025-10-01",
+    "2026-01-01",
+    "2026-11-01"
+  ],
+  "blocos": [
+    {
+      "treino": 427,
+      "validacao": 91
+    },
+    {
+      "treino": 518,
+      "validacao": 92
+    },
+    {
+      "treino": 610,
+      "validacao": 92
+    }
+  ],
+  "n_pre_teste": 702,
+  "n_teste": 304,
+  "mae_semanal_teste": 2228.4766924342216,
+  "vencedores": [
+    {
+      "semente": 11,
+      "metodo": "aleatoria",
+      "candidato": 74,
+      "parametros": {
+        "learning_rate": 0.1,
+        "max_leaf_nodes": 5,
+        "min_samples_leaf": 8,
+        "max_iter": 300
+      },
+      "mae_validacao": 1290.2313182573873,
+      "mae_teste": 1232.3800028509424
+    },
+    {
+      "semente": 11,
+      "metodo": "bayesiana",
+      "candidato": 116,
+      "parametros": {
+        "learning_rate": 0.2,
+        "max_leaf_nodes": 5,
+        "min_samples_leaf": 32,
+        "max_iter": 300
+      },
+      "mae_validacao": 1268.7226124116316,
+      "mae_teste": 1183.516079496745
+    },
+    {
+      "semente": 23,
+      "metodo": "bayesiana",
+      "candidato": 116,
+      "parametros": {
+        "learning_rate": 0.2,
+        "max_leaf_nodes": 5,
+        "min_samples_leaf": 32,
+        "max_iter": 300
+      },
+      "mae_validacao": 1268.7226124116316,
+      "mae_teste": 1183.516079496745
+    },
+    {
+      "semente": 23,
+      "metodo": "aleatoria",
+      "candidato": 143,
+      "parametros": {
+        "learning_rate": 0.2,
+        "max_leaf_nodes": 33,
+        "min_samples_leaf": 32,
+        "max_iter": 300
+      },
+      "mae_validacao": 1286.9004859804343,
+      "mae_teste": 1225.9526018740987
+    },
+    {
+      "semente": 42,
+      "metodo": "aleatoria",
+      "candidato": 127,
+      "parametros": {
+        "learning_rate": 0.2,
+        "max_leaf_nodes": 17,
+        "min_samples_leaf": 8,
+        "max_iter": 150
+      },
+      "mae_validacao": 1331.9439363830156,
+      "mae_teste": 1259.5632978560802
+    },
+    {
+      "semente": 42,
+      "metodo": "bayesiana",
+      "candidato": 80,
+      "parametros": {
+        "learning_rate": 0.1,
+        "max_leaf_nodes": 5,
+        "min_samples_leaf": 32,
+        "max_iter": 300
+      },
+      "mae_validacao": 1245.8393479216807,
+      "mae_teste": 1225.1614396842717
+    },
+    {
+      "semente": 73,
+      "metodo": "bayesiana",
+      "candidato": 80,
+      "parametros": {
+        "learning_rate": 0.1,
+        "max_leaf_nodes": 5,
+        "min_samples_leaf": 32,
+        "max_iter": 300
+      },
+      "mae_validacao": 1245.8393479216807,
+      "mae_teste": 1225.1614396842717
+    },
+    {
+      "semente": 73,
+      "metodo": "aleatoria",
+      "candidato": 80,
+      "parametros": {
+        "learning_rate": 0.1,
+        "max_leaf_nodes": 5,
+        "min_samples_leaf": 32,
+        "max_iter": 300
+      },
+      "mae_validacao": 1245.8393479216807,
+      "mae_teste": 1225.1614396842717
+    },
+    {
+      "semente": 101,
+      "metodo": "aleatoria",
+      "candidato": 112,
+      "parametros": {
+        "learning_rate": 0.2,
+        "max_leaf_nodes": 5,
+        "min_samples_leaf": 16,
+        "max_iter": 150
+      },
+      "mae_validacao": 1296.790072191814,
+      "mae_teste": 1258.068655355925
+    },
+    {
+      "semente": 101,
+      "metodo": "bayesiana",
+      "candidato": 80,
+      "parametros": {
+        "learning_rate": 0.1,
+        "max_leaf_nodes": 5,
+        "min_samples_leaf": 32,
+        "max_iter": 300
+      },
+      "mae_validacao": 1245.8393479216807,
+      "mae_teste": 1225.1614396842717
+    }
+  ],
+  "versoes": {
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "sklearn": "1.9.1"
+  },
+  "mae_validacao": {
+    "aleatoria": {
+      "mediana": 1290.2313182573873,
+      "minimo": 1245.8393479216807,
+      "maximo": 1331.9439363830156
+    },
+    "bayesiana": {
+      "mediana": 1245.8393479216807,
+      "minimo": 1245.8393479216807,
+      "maximo": 1268.7226124116316
+    },
+    "diferenca_pareada_bayes_menos_aleatoria": {
+      "mediana": -21.508705845755685,
+      "minimo": -86.10458846133497,
+      "maximo": 0.0
+    },
+    "vitorias_aleatoria": 0,
+    "vitorias_bayesiana": 4,
+    "empates": 1
+  },
+  "mae_teste": {
+    "aleatoria": {
+      "mediana": 1232.3800028509424,
+      "minimo": 1225.1614396842717,
+      "maximo": 1259.5632978560802
+    },
+    "bayesiana": {
+      "mediana": 1225.1614396842717,
+      "minimo": 1183.516079496745,
+      "maximo": 1225.1614396842717
+    },
+    "diferenca_pareada_bayes_menos_aleatoria": {
+      "mediana": -34.4018581718085,
+      "minimo": -48.86392335419737,
+      "maximo": 0.0
+    },
+    "vitorias_aleatoria": 0,
+    "vitorias_bayesiana": 4,
+    "empates": 1
+  }
+}

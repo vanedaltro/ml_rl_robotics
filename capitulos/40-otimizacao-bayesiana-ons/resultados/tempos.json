@@ -1,0 +1,52 @@
+[
+  {
+    "semente": 11,
+    "metodo": "aleatoria",
+    "busca_segundos": 9.267340632000014
+  },
+  {
+    "semente": 11,
+    "metodo": "bayesiana",
+    "busca_segundos": 12.37556806900011
+  },
+  {
+    "semente": 23,
+    "metodo": "bayesiana",
+    "busca_segundos": 7.881195257999934
+  },
+  {
+    "semente": 23,
+    "metodo": "aleatoria",
+    "busca_segundos": 10.96692500600011
+  },
+  {
+    "semente": 42,
+    "metodo": "aleatoria",
+    "busca_segundos": 14.014131873999986
+  },
+  {
+    "semente": 42,
+    "metodo": "bayesiana",
+    "busca_segundos": 18.306146717000047
+  },
+  {
+    "semente": 73,
+    "metodo": "bayesiana",
+    "busca_segundos": 11.448841971000093
+  },
+  {
+    "semente": 73,
+    "metodo": "aleatoria",
+    "busca_segundos": 8.893676300999914
+  },
+  {
+    "semente": 101,
+    "metodo": "aleatoria",
+    "busca_segundos": 8.304620862000093
+  },
+  {
+    "semente": 101,
+    "metodo": "bayesiana",
+    "busca_segundos": 9.244414586999937
+  }
+]

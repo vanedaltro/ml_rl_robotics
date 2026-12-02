@@ -65,5 +65,6 @@ A [trilha de Reinforcement Learning](rl-em-5-minutos/) reúne 15 laboratórios e
 | 33 | [Limiar de treino ternário: fixo ou adaptativo?](capitulos/33-limiares-ternarios/) | [Experimento e resultados](capitulos/33-limiares-ternarios/README.md) |
 | 34 | [LoRA em PyTorch: adaptação e retenção](capitulos/34-lora-retencao/) | [Artigo](https://www.linkedin.com/pulse/lora-na-pr%25C3%25A1tica-como-ensinar-uma-tarefa-nova-sem-o-santos-daltro-bhojf/) · [Post](https://lnkd.in/p/dtZecDCw) |
 | 35 | [Causalidade, A/B e uplift no churn](capitulos/35-churn-uplift/) | [Artigo](https://www.linkedin.com/pulse/quem-vale-pena-tentar-reter-causalidade-testes-ab-e-santos-daltro-dglzf/) · [Post](https://lnkd.in/p/dMFyppm5) |
+| 40 | [Otimização bayesiana com dados do ONS](capitulos/40-otimizacao-bayesiana-ons/) | [Artigo](https://www.linkedin.com/pulse/otimiza%25C3%25A7%25C3%25A3o-bayesiana-na-pr%25C3%25A1tica-qual-modelo-vale-pena-santos-daltro-tbeff/) · [Post](https://www.linkedin.com/feed/update/urn:li:ugcPost:7533866634961358848/) |
 
 Resultados de laboratórios sintéticos e tempos de execução dependem da configuração e não são métricas de produção. O repositório não inclui bases externas. Os pesos do carrinho-pêndulo são a exceção documentada no episódio 8. Veja a [licença MIT](LICENSE) para o código; datasets de terceiros têm condições próprias.

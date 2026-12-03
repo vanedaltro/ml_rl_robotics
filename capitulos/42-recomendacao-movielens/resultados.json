@@ -1,0 +1,185 @@
+{
+  "setup": {
+    "source": "https://files.grouplens.org/datasets/movielens/ml-100k.zip",
+    "dataset_sha256": "50d2a982c66986937beb9ffb3aa76efe955bf3d5c6b761f4e3a7cd717c6a3229",
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "torch": "2.9.1+cpu",
+    "platform": "x86_64",
+    "cutoff_utc": "1998-03-07T02:21:09+00:00",
+    "cutoff_unix": 889237269,
+    "train_rows": 79999,
+    "test_rows": 20001,
+    "train_users": 751,
+    "train_catalog": 1616,
+    "train_positives": 44072,
+    "k": 10,
+    "knn_neighbors": 40,
+    "rating_positive_threshold": 4,
+    "bpr_seeds": [
+      7,
+      17,
+      29
+    ],
+    "bpr_epochs": 18,
+    "bpr_dimensions": 32,
+    "bpr_batch": 2048,
+    "bpr_lr": 0.02
+  },
+  "cohorts": {
+    "warm": {
+      "counts": {
+        "test_users": 109,
+        "users_with_positive": 98,
+        "users_with_rankable_positive": 95,
+        "test_positives": 1612,
+        "test_positives_rankable": 1571,
+        "positives_outside_catalog": 41,
+        "positives_seen_in_train": 0,
+        "popularity_fallback_users": 1,
+        "target_coverage": 0.9745657568238213
+      },
+      "metrics": {
+        "popularity": {
+          "all_positive": {
+            "recall": 0.1000134020369412,
+            "ndcg": 0.15327547465451247
+          },
+          "rankable_only": {
+            "recall": 0.10781791415020844,
+            "ndcg": 0.1595847885517469
+          }
+        },
+        "item_knn": {
+          "all_positive": {
+            "recall": 0.0622104906231014,
+            "ndcg": 0.12453404505044587
+          },
+          "rankable_only": {
+            "recall": 0.06656003404378875,
+            "ndcg": 0.12956265437030146
+          }
+        },
+        "pytorch_bpr": {
+          "all_positive": {
+            "recall": 0.08551847713076532,
+            "ndcg": 0.13828545929213207
+          },
+          "rankable_only": {
+            "recall": 0.0933643822163237,
+            "ndcg": 0.14449459388367047
+          }
+        }
+      },
+      "pytorch_runs": {
+        "7": {
+          "all_positive": {
+            "recall": 0.08424541215075909,
+            "ndcg": 0.13179534393364728
+          },
+          "rankable_only": {
+            "recall": 0.09128467091608232,
+            "ndcg": 0.13758501612307597
+          }
+        },
+        "17": {
+          "all_positive": {
+            "recall": 0.08549507048324596,
+            "ndcg": 0.1401310949851784
+          },
+          "rankable_only": {
+            "recall": 0.09476245371719402,
+            "ndcg": 0.1467383750115038
+          }
+        },
+        "29": {
+          "all_positive": {
+            "recall": 0.08681494875829093,
+            "ndcg": 0.14292993895757053
+          },
+          "rankable_only": {
+            "recall": 0.09404602201569479,
+            "ndcg": 0.14916039051643165
+          }
+        }
+      }
+    },
+    "cold": {
+      "counts": {
+        "test_users": 192,
+        "users_with_positive": 192,
+        "users_with_rankable_positive": 192,
+        "test_positives": 9691,
+        "test_positives_rankable": 9637,
+        "positives_outside_catalog": 54,
+        "positives_seen_in_train": 0,
+        "popularity_fallback_users": 192,
+        "target_coverage": 0.9944278196264575
+      },
+      "metrics": {
+        "popularity": {
+          "all_positive": {
+            "recall": 0.07448080927578173,
+            "ndcg": 0.3304695490009359
+          },
+          "rankable_only": {
+            "recall": 0.0750885202749161,
+            "ndcg": 0.3305321979769628
+          }
+        },
+        "item_knn": {
+          "all_positive": {
+            "recall": 0.07448080927578173,
+            "ndcg": 0.3304695490009359
+          },
+          "rankable_only": {
+            "recall": 0.0750885202749161,
+            "ndcg": 0.3305321979769628
+          }
+        },
+        "pytorch_bpr": {
+          "all_positive": {
+            "recall": 0.07448080927578173,
+            "ndcg": 0.3304695490009359
+          },
+          "rankable_only": {
+            "recall": 0.0750885202749161,
+            "ndcg": 0.3305321979769628
+          }
+        }
+      },
+      "pytorch_runs": {
+        "7": {
+          "all_positive": {
+            "recall": 0.07448080927578173,
+            "ndcg": 0.3304695490009359
+          },
+          "rankable_only": {
+            "recall": 0.0750885202749161,
+            "ndcg": 0.3305321979769628
+          }
+        },
+        "17": {
+          "all_positive": {
+            "recall": 0.07448080927578173,
+            "ndcg": 0.3304695490009359
+          },
+          "rankable_only": {
+            "recall": 0.0750885202749161,
+            "ndcg": 0.3305321979769628
+          }
+        },
+        "29": {
+          "all_positive": {
+            "recall": 0.07448080927578173,
+            "ndcg": 0.3304695490009359
+          },
+          "rankable_only": {
+            "recall": 0.0750885202749161,
+            "ndcg": 0.3305321979769628
+          }
+        }
+      }
+    }
+  }
+}

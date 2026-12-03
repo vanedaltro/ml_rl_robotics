@@ -26,6 +26,10 @@ A [trilha de Reinforcement Learning](rl-em-5-minutos/) reúne 15 laboratórios e
 
 [Série com oito episódios e quatro extras](robotica-com-rodas/): modelagem em MJCF, Gymnasium, PPO, robustez em simulação e um comparativo de PID, LQR, MPC e PPO. Cada laboratório tem código e testes.
 
+## Extras
+
+- [Lean 4: provas verificáveis](extras/lean-4/). Cinco provas em Lean puro, auditoria de axiomas e um teste negativo.
+
 ## Capítulos
 
 | Nº | Código e instruções | Artigo |

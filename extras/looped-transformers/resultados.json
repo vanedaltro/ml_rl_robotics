@@ -1,0 +1,350 @@
+{
+  "experiment": "classificação de destino em mapas aleatórios sintéticos",
+  "env": {
+    "python": "3.12.16",
+    "torch": "2.15.0+cpu",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "machine": "x86_64",
+    "device": "CPU",
+    "torch_threads": 1
+  },
+  "config": {
+    "steps": 650,
+    "batch": 64,
+    "nodes": 10,
+    "hops": 3,
+    "depth": 3,
+    "width": 32,
+    "heads": 4,
+    "lr": 0.001,
+    "test_size": 2048,
+    "seeds": [
+      17,
+      29,
+      43
+    ]
+  },
+  "test_seed": 900001,
+  "baselines": {
+    "uniform_in_expectation": 0.1,
+    "return_start": 0.177734375,
+    "return_after_one_hop": 0.3408203125
+  },
+  "runs": [
+    {
+      "arm": "single",
+      "seed": 17,
+      "params": 9610,
+      "block_calls": 1,
+      "accuracy": 0.373046875,
+      "latency_batch_1": {
+        "p50_ms": 0.12722,
+        "p95_ms": 0.199277
+      }
+    },
+    {
+      "arm": "loop",
+      "seed": 17,
+      "params": 9610,
+      "block_calls": 3,
+      "accuracy": 0.42138671875,
+      "latency_batch_1": {
+        "p50_ms": 0.307509,
+        "p95_ms": 0.50269
+      },
+      "depth_sweep": [
+        {
+          "steps": 1,
+          "accuracy": 0.29931640625,
+          "p50_ms": 0.127501,
+          "p95_ms": 0.18782
+        },
+        {
+          "steps": 2,
+          "accuracy": 0.3974609375,
+          "p50_ms": 0.220118,
+          "p95_ms": 0.421208
+        },
+        {
+          "steps": 3,
+          "accuracy": 0.42138671875,
+          "p50_ms": 0.314229,
+          "p95_ms": 0.54992
+        },
+        {
+          "steps": 4,
+          "accuracy": 0.41748046875,
+          "p50_ms": 0.417012,
+          "p95_ms": 0.663309
+        },
+        {
+          "steps": 5,
+          "accuracy": 0.3935546875,
+          "p50_ms": 0.499765,
+          "p95_ms": 0.714715
+        },
+        {
+          "steps": 6,
+          "accuracy": 0.3720703125,
+          "p50_ms": 0.592333,
+          "p95_ms": 0.847304
+        }
+      ]
+    },
+    {
+      "arm": "distinct",
+      "seed": 17,
+      "params": 26698,
+      "block_calls": 3,
+      "accuracy": 0.5068359375,
+      "latency_batch_1": {
+        "p50_ms": 0.30193,
+        "p95_ms": 0.404834
+      },
+      "retrofit": [
+        {
+          "repeat_middle": 2,
+          "damp": false,
+          "block_calls": 4,
+          "accuracy": 0.47119140625,
+          "p50_ms": 0.410762,
+          "p95_ms": 0.578202
+        },
+        {
+          "repeat_middle": 2,
+          "damp": true,
+          "block_calls": 4,
+          "accuracy": 0.4951171875,
+          "p50_ms": 0.446155,
+          "p95_ms": 0.893833
+        },
+        {
+          "repeat_middle": 3,
+          "damp": false,
+          "block_calls": 5,
+          "accuracy": 0.42919921875,
+          "p50_ms": 0.495499,
+          "p95_ms": 0.602829
+        },
+        {
+          "repeat_middle": 3,
+          "damp": true,
+          "block_calls": 5,
+          "accuracy": 0.4931640625,
+          "p50_ms": 0.532824,
+          "p95_ms": 0.657901
+        }
+      ]
+    },
+    {
+      "arm": "single",
+      "seed": 29,
+      "params": 9610,
+      "block_calls": 1,
+      "accuracy": 0.37548828125,
+      "latency_batch_1": {
+        "p50_ms": 0.127981,
+        "p95_ms": 0.21459
+      }
+    },
+    {
+      "arm": "loop",
+      "seed": 29,
+      "params": 9610,
+      "block_calls": 3,
+      "accuracy": 0.4130859375,
+      "latency_batch_1": {
+        "p50_ms": 0.306387,
+        "p95_ms": 0.456811
+      },
+      "depth_sweep": [
+        {
+          "steps": 1,
+          "accuracy": 0.296875,
+          "p50_ms": 0.128191,
+          "p95_ms": 0.183583
+        },
+        {
+          "steps": 2,
+          "accuracy": 0.39208984375,
+          "p50_ms": 0.218146,
+          "p95_ms": 0.363402
+        },
+        {
+          "steps": 3,
+          "accuracy": 0.4130859375,
+          "p50_ms": 0.313738,
+          "p95_ms": 0.467557
+        },
+        {
+          "steps": 4,
+          "accuracy": 0.42431640625,
+          "p50_ms": 0.400087,
+          "p95_ms": 0.594706
+        },
+        {
+          "steps": 5,
+          "accuracy": 0.41845703125,
+          "p50_ms": 0.498694,
+          "p95_ms": 0.632933
+        },
+        {
+          "steps": 6,
+          "accuracy": 0.3984375,
+          "p50_ms": 0.599414,
+          "p95_ms": 0.787544
+        }
+      ]
+    },
+    {
+      "arm": "distinct",
+      "seed": 29,
+      "params": 26698,
+      "block_calls": 3,
+      "accuracy": 0.5712890625,
+      "latency_batch_1": {
+        "p50_ms": 0.333867,
+        "p95_ms": 0.531903
+      },
+      "retrofit": [
+        {
+          "repeat_middle": 2,
+          "damp": false,
+          "block_calls": 4,
+          "accuracy": 0.48876953125,
+          "p50_ms": 0.420848,
+          "p95_ms": 0.711581
+        },
+        {
+          "repeat_middle": 2,
+          "damp": true,
+          "block_calls": 4,
+          "accuracy": 0.5419921875,
+          "p50_ms": 0.454327,
+          "p95_ms": 0.650159
+        },
+        {
+          "repeat_middle": 3,
+          "damp": false,
+          "block_calls": 5,
+          "accuracy": 0.42578125,
+          "p50_ms": 0.54981,
+          "p95_ms": 0.810558
+        },
+        {
+          "repeat_middle": 3,
+          "damp": true,
+          "block_calls": 5,
+          "accuracy": 0.5419921875,
+          "p50_ms": 0.582028,
+          "p95_ms": 0.855205
+        }
+      ]
+    },
+    {
+      "arm": "single",
+      "seed": 43,
+      "params": 9610,
+      "block_calls": 1,
+      "accuracy": 0.396484375,
+      "latency_batch_1": {
+        "p50_ms": 0.146328,
+        "p95_ms": 0.409665
+      }
+    },
+    {
+      "arm": "loop",
+      "seed": 43,
+      "params": 9610,
+      "block_calls": 3,
+      "accuracy": 0.44384765625,
+      "latency_batch_1": {
+        "p50_ms": 0.337964,
+        "p95_ms": 0.587276
+      },
+      "depth_sweep": [
+        {
+          "steps": 1,
+          "accuracy": 0.32177734375,
+          "p50_ms": 0.14064,
+          "p95_ms": 0.242992
+        },
+        {
+          "steps": 2,
+          "accuracy": 0.40478515625,
+          "p50_ms": 0.220138,
+          "p95_ms": 0.383371
+        },
+        {
+          "steps": 3,
+          "accuracy": 0.44384765625,
+          "p50_ms": 0.324113,
+          "p95_ms": 0.594276
+        },
+        {
+          "steps": 4,
+          "accuracy": 0.416015625,
+          "p50_ms": 0.422159,
+          "p95_ms": 0.797079
+        },
+        {
+          "steps": 5,
+          "accuracy": 0.3935546875,
+          "p50_ms": 0.604982,
+          "p95_ms": 0.931969
+        },
+        {
+          "steps": 6,
+          "accuracy": 0.37744140625,
+          "p50_ms": 0.621928,
+          "p95_ms": 0.951258
+        }
+      ]
+    },
+    {
+      "arm": "distinct",
+      "seed": 43,
+      "params": 26698,
+      "block_calls": 3,
+      "accuracy": 0.51171875,
+      "latency_batch_1": {
+        "p50_ms": 0.306687,
+        "p95_ms": 0.464413
+      },
+      "retrofit": [
+        {
+          "repeat_middle": 2,
+          "damp": false,
+          "block_calls": 4,
+          "accuracy": 0.47900390625,
+          "p50_ms": 0.424834,
+          "p95_ms": 0.755156
+        },
+        {
+          "repeat_middle": 2,
+          "damp": true,
+          "block_calls": 4,
+          "accuracy": 0.5126953125,
+          "p50_ms": 0.452275,
+          "p95_ms": 0.707545
+        },
+        {
+          "repeat_middle": 3,
+          "damp": false,
+          "block_calls": 5,
+          "accuracy": 0.43798828125,
+          "p50_ms": 0.530371,
+          "p95_ms": 0.864289
+        },
+        {
+          "repeat_middle": 3,
+          "damp": true,
+          "block_calls": 5,
+          "accuracy": 0.50634765625,
+          "p50_ms": 0.656338,
+          "p95_ms": 1.035614
+        }
+      ]
+    }
+  ]
+}

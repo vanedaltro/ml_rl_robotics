@@ -51,3 +51,26 @@ O loop triplo ganhou 4,44 pontos percentuais sobre o modelo treinado com uma apl
 `resultados.json` inclui versões, configuração, três sementes, parâmetros, acurácia, p50/p95 e a varredura por profundidade. Compare **as mesmas sementes e exemplos**, não apenas o maior número de uma execução. Há somente uma tarefa sintética e um orçamento; os resultados não estabelecem superioridade universal. As diferenças de latência valem para o ambiente registrado; não medimos GPU, pico de memória, treinamento distribuído nem cache KV. Menos pesos únicos reduz memória dos pesos para o mesmo dtype, mas ativações de treino podem ainda crescer com o desenrolamento do loop.
 
 Referências: [Training-Free Looped Transformers](https://arxiv.org/abs/2605.23872) e [Looped Transformers: Architecture, Training, and Inference](https://arxiv.org/abs/2611.35712v2).
+
+## Extra: compartilhamento de pesos × quantização INT8
+
+Compartilhar responde **quantas matrizes distintas guardar**; quantizar responde **como representar parte dessas matrizes**. As técnicas podem ser combinadas. Neste extra repetimos a comparação com três passagens e duas arquiteturas (loop compartilhado e pilha distinta). Cada uma é treinada uma vez em FP32 por semente e comparada com uma cópia quantizada **após** o treino (PTQ), sem ajuste fino ou calibração de ativações.
+
+```bash
+python quantizacao.py --out resultados_quantizacao.json
+```
+
+O código quantiza só os pesos das duas projeções do MLP de cada bloco e da projeção final. Embeddings, atenção, normalizações, ativações e vieses continuam em FP32. Para cada linha de saída, calcula `s = max(abs(w)) / 127` (`s = 1` para linha nula), guarda `q = clamp(round(w / s), -127, 127)` como INT8 e usa `peso ≈ s * q` na inferência. Cada linha tem a própria escala. A multiplicação matricial ainda é **FP32**: a camada reconstrói os pesos a cada chamada. Este código demonstra economia de armazenamento de pesos, não aceleração por kernels INT8.
+
+`tensor_bytes` é a soma dos bytes dos tensores no `state_dict`, incluindo escalas e vieses. Não é o tamanho de um arquivo serializado, a RAM de pico nem memória de ativações ou cache KV. Compare em pares por semente: parâmetros da arquitetura permanecem os mesmos antes/depois da PTQ, embora a cópia represente os pesos quantizados em buffers; o loop mantém três chamadas do bloco em todas as medições. Latência é por inferência completa, batch 1, CPU e uma thread; não transfira os números para outras máquinas.
+
+### Resultado do extra
+
+| Arquitetura | Pesos | Tensores (bytes) | Acurácia média | Mediana dos p50 | Mediana dos p95 |
+| --- | --- | ---: | ---: | ---: | ---: |
+| Loop | FP32 | 38.440 | 42,61% | 0,300 ms | 0,413 ms |
+| Loop | INT8 parcial | 25.616 | 42,68% | 0,383 ms | 0,563 ms |
+| Distinta | FP32 | 106.792 | 52,99% | 0,308 ms | 0,466 ms |
+| Distinta | INT8 parcial | 70.160 | 53,04% | 0,373 ms | 0,535 ms |
+
+Cada linha resume as três sementes (17, 29 e 43) no mesmo conjunto de teste com 2.048 exemplos. A PTQ reduziu a soma de bytes dos tensores em 33,36% no loop e 34,30% na pilha distinta, com variações médias descritivas de apenas +0,065 e +0,049 ponto percentual em acurácia, respectivamente. Não interpretamos essas pequenas diferenças como melhora. O p50 mediano aumentou nas duas arquiteturas; a reconstrução de pesos faz parte do tempo medido, mas não foi isolada em um perfil. Contra a pilha FP32, o loop com INT8 parcial economizou 76,01% nos tensores, com menor acurácia neste problema. São medições desta tarefa sintética e desta implementação, não previsões para LLMs.

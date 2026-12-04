@@ -1,0 +1,170 @@
+{
+  "task": "synthetic pointer chasing",
+  "torch": "2.15.0+cpu",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "threads": 1,
+  "test_seed": 900001,
+  "config": {
+    "steps": 650,
+    "batch": 64,
+    "nodes": 10,
+    "hops": 3,
+    "depth": 3,
+    "width": 32,
+    "heads": 4,
+    "test_size": 2048,
+    "seeds": [
+      17,
+      29,
+      43
+    ],
+    "lr": 0.001
+  },
+  "scope": "INT8 per output row in MLPs and final Linear; FP32 compute and attention",
+  "runs": [
+    {
+      "arm": "loop",
+      "precision": "fp32",
+      "seed": 17,
+      "architecture_params": 9610,
+      "block_calls": 3,
+      "int8_values": 0,
+      "tensor_bytes": 38440,
+      "accuracy": 0.42138671875,
+      "p50_ms": 0.298526,
+      "p95_ms": 0.362271
+    },
+    {
+      "arm": "loop",
+      "precision": "int8_partial",
+      "seed": 17,
+      "architecture_params": 9610,
+      "block_calls": 3,
+      "int8_values": 4416,
+      "tensor_bytes": 25616,
+      "accuracy": 0.42236328125,
+      "p50_ms": 0.356562,
+      "p95_ms": 0.489761
+    },
+    {
+      "arm": "distinct",
+      "precision": "fp32",
+      "seed": 17,
+      "architecture_params": 26698,
+      "block_calls": 3,
+      "int8_values": 0,
+      "tensor_bytes": 106792,
+      "accuracy": 0.5068359375,
+      "p50_ms": 0.301499,
+      "p95_ms": 0.385314
+    },
+    {
+      "arm": "distinct",
+      "precision": "int8_partial",
+      "seed": 17,
+      "architecture_params": 26698,
+      "block_calls": 3,
+      "int8_values": 12608,
+      "tensor_bytes": 70160,
+      "accuracy": 0.5078125,
+      "p50_ms": 0.359015,
+      "p95_ms": 0.443101
+    },
+    {
+      "arm": "loop",
+      "precision": "fp32",
+      "seed": 29,
+      "architecture_params": 9610,
+      "block_calls": 3,
+      "int8_values": 0,
+      "tensor_bytes": 38440,
+      "accuracy": 0.4130859375,
+      "p50_ms": 0.310473,
+      "p95_ms": 0.480377
+    },
+    {
+      "arm": "loop",
+      "precision": "int8_partial",
+      "seed": 29,
+      "architecture_params": 9610,
+      "block_calls": 3,
+      "int8_values": 4416,
+      "tensor_bytes": 25616,
+      "accuracy": 0.4140625,
+      "p50_ms": 0.382841,
+      "p95_ms": 0.56306
+    },
+    {
+      "arm": "distinct",
+      "precision": "fp32",
+      "seed": 29,
+      "architecture_params": 26698,
+      "block_calls": 3,
+      "int8_values": 0,
+      "tensor_bytes": 106792,
+      "accuracy": 0.5712890625,
+      "p50_ms": 0.340759,
+      "p95_ms": 1.386679
+    },
+    {
+      "arm": "distinct",
+      "precision": "int8_partial",
+      "seed": 29,
+      "architecture_params": 26698,
+      "block_calls": 3,
+      "int8_values": 12608,
+      "tensor_bytes": 70160,
+      "accuracy": 0.57177734375,
+      "p50_ms": 0.385215,
+      "p95_ms": 0.935947
+    },
+    {
+      "arm": "loop",
+      "precision": "fp32",
+      "seed": 43,
+      "architecture_params": 9610,
+      "block_calls": 3,
+      "int8_values": 0,
+      "tensor_bytes": 38440,
+      "accuracy": 0.44384765625,
+      "p50_ms": 0.300118,
+      "p95_ms": 0.412836
+    },
+    {
+      "arm": "loop",
+      "precision": "int8_partial",
+      "seed": 43,
+      "architecture_params": 9610,
+      "block_calls": 3,
+      "int8_values": 4416,
+      "tensor_bytes": 25616,
+      "accuracy": 0.44384765625,
+      "p50_ms": 0.393187,
+      "p95_ms": 0.664541
+    },
+    {
+      "arm": "distinct",
+      "precision": "fp32",
+      "seed": 43,
+      "architecture_params": 26698,
+      "block_calls": 3,
+      "int8_values": 0,
+      "tensor_bytes": 106792,
+      "accuracy": 0.51171875,
+      "p50_ms": 0.308451,
+      "p95_ms": 0.466156
+    },
+    {
+      "arm": "distinct",
+      "precision": "int8_partial",
+      "seed": 43,
+      "architecture_params": 26698,
+      "block_calls": 3,
+      "int8_values": 12608,
+      "tensor_bytes": 70160,
+      "accuracy": 0.51171875,
+      "p50_ms": 0.373447,
+      "p95_ms": 0.535179
+    }
+  ]
+}

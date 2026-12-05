@@ -1,0 +1,1529 @@
+{
+  "torch": "2.15.0+cpu",
+  "python": "3.12.16",
+  "machine": "x86_64",
+  "threads": 1,
+  "steps": 600,
+  "n": 256,
+  "batch_size": 48,
+  "seeds": [
+    7,
+    13,
+    23
+  ],
+  "train_max_tokens": 32,
+  "runs": [
+    {
+      "mode": "mha",
+      "seed": 7,
+      "params": 35296,
+      "train_loss": [
+        [
+          1,
+          2.441901445388794
+        ],
+        [
+          100,
+          1.9957104921340942
+        ],
+        [
+          200,
+          0.35206738114356995
+        ],
+        [
+          300,
+          0.017052898183465004
+        ],
+        [
+          400,
+          0.004482693504542112
+        ],
+        [
+          500,
+          0.0022003783378750086
+        ],
+        [
+          600,
+          0.0018502689199522138
+        ]
+      ],
+      "stream_max_abs": 1.8596649169921875e-05,
+      "evaluation": [
+        {
+          "suite": "distância fixa",
+          "length": 16,
+          "distance": 8,
+          "diversity": null,
+          "hits": 256,
+          "n": 256,
+          "nll": 0.002438323645037599,
+          "payload_bytes": 16384
+        },
+        {
+          "suite": "alvo distante",
+          "length": 16,
+          "distance": 12,
+          "diversity": null,
+          "hits": 256,
+          "n": 256,
+          "nll": 0.002233852559584193,
+          "payload_bytes": 16384
+        },
+        {
+          "suite": "distância fixa",
+          "length": 32,
+          "distance": 8,
+          "diversity": null,
+          "hits": 256,
+          "n": 256,
+          "nll": 0.0023692643881076947,
+          "payload_bytes": 32768
+        },
+        {
+          "suite": "alvo distante",
+          "length": 32,
+          "distance": 28,
+          "diversity": null,
+          "hits": 255,
+          "n": 256,
+          "nll": 0.010342598223360255,
+          "payload_bytes": 32768
+        },
+        {
+          "suite": "distância fixa",
+          "length": 64,
+          "distance": 8,
+          "diversity": null,
+          "hits": 256,
+          "n": 256,
+          "nll": 0.002712105168029666,
+          "payload_bytes": 65536
+        },
+        {
+          "suite": "alvo distante",
+          "length": 64,
+          "distance": 60,
+          "diversity": null,
+          "hits": 256,
+          "n": 256,
+          "nll": 0.00355368347663898,
+          "payload_bytes": 65536
+        },
+        {
+          "suite": "distância fixa",
+          "length": 128,
+          "distance": 8,
+          "diversity": null,
+          "hits": 256,
+          "n": 256,
+          "nll": 0.0052361051784828305,
+          "payload_bytes": 131072
+        },
+        {
+          "suite": "alvo distante",
+          "length": 128,
+          "distance": 124,
+          "diversity": null,
+          "hits": 256,
+          "n": 256,
+          "nll": 0.0024443575530312955,
+          "payload_bytes": 131072
+        },
+        {
+          "suite": "distância fixa",
+          "length": 256,
+          "distance": 8,
+          "diversity": null,
+          "hits": 253,
+          "n": 256,
+          "nll": 0.043174870981602,
+          "payload_bytes": 262144
+        },
+        {
+          "suite": "alvo distante",
+          "length": 256,
+          "distance": 252,
+          "diversity": null,
+          "hits": 249,
+          "n": 256,
+          "nll": 0.057638361817225814,
+          "payload_bytes": 262144
+        },
+        {
+          "suite": "interferência",
+          "length": 128,
+          "distance": 96,
+          "diversity": 2,
+          "hits": 256,
+          "n": 256,
+          "nll": 0.0018258027121191844,
+          "payload_bytes": 131072
+        },
+        {
+          "suite": "interferência",
+          "length": 128,
+          "distance": 96,
+          "diversity": 8,
+          "hits": 256,
+          "n": 256,
+          "nll": 0.002512694671167992,
+          "payload_bytes": 131072
+        },
+        {
+          "suite": "interferência",
+          "length": 128,
+          "distance": 96,
+          "diversity": 24,
+          "hits": 256,
+          "n": 256,
+          "nll": 0.0024555873969802633,
+          "payload_bytes": 131072
+        }
+      ]
+    },
+    {
+      "mode": "mha",
+      "seed": 13,
+      "params": 35296,
+      "train_loss": [
+        [
+          1,
+          2.1459274291992188
+        ],
+        [
+          100,
+          1.9502129554748535
+        ],
+        [
+          200,
+          0.5722567439079285
+        ],
+        [
+          300,
+          0.02316346764564514
+        ],
+        [
+          400,
+          0.010280582122504711
+        ],
+        [
+          500,
+          0.003550443798303604
+        ],
+        [
+          600,
+          0.09397851675748825
+        ]
+      ],
+      "stream_max_abs": 1.0251998901367188e-05,
+      "evaluation": [
+        {
+          "suite": "distância fixa",
+          "length": 16,
+          "distance": 8,
+          "diversity": null,
+          "hits": 255,
+          "n": 256,
+          "nll": 0.01913048030110076,
+          "payload_bytes": 16384
+        },
+        {
+          "suite": "alvo distante",
+          "length": 16,
+          "distance": 12,
+          "diversity": null,
+          "hits": 254,
+          "n": 256,
+          "nll": 0.029697132238652557,
+          "payload_bytes": 16384
+        },
+        {
+          "suite": "distância fixa",
+          "length": 32,
+          "distance": 8,
+          "diversity": null,
+          "hits": 250,
+          "n": 256,
+          "nll": 0.09128760447492823,
+          "payload_bytes": 32768
+        },
+        {
+          "suite": "alvo distante",
+          "length": 32,
+          "distance": 28,
+          "diversity": null,
+          "hits": 253,
+          "n": 256,
+          "nll": 0.05181425344198942,
+          "payload_bytes": 32768
+        },
+        {
+          "suite": "distância fixa",
+          "length": 64,
+          "distance": 8,
+          "diversity": null,
+          "hits": 247,
+          "n": 256,
+          "nll": 0.11033808207139373,
+          "payload_bytes": 65536
+        },
+        {
+          "suite": "alvo distante",
+          "length": 64,
+          "distance": 60,
+          "diversity": null,
+          "hits": 248,
+          "n": 256,
+          "nll": 0.07130928011611104,
+          "payload_bytes": 65536
+        },
+        {
+          "suite": "distância fixa",
+          "length": 128,
+          "distance": 8,
+          "diversity": null,
+          "hits": 240,
+          "n": 256,
+          "nll": 0.22721040435135365,
+          "payload_bytes": 131072
+        },
+        {
+          "suite": "alvo distante",
+          "length": 128,
+          "distance": 124,
+          "diversity": null,
+          "hits": 250,
+          "n": 256,
+          "nll": 0.05061237409245223,
+          "payload_bytes": 131072
+        },
+        {
+          "suite": "distância fixa",
+          "length": 256,
+          "distance": 8,
+          "diversity": null,
+          "hits": 220,
+          "n": 256,
+          "nll": 0.45597902312874794,
+          "payload_bytes": 262144
+        },
+        {
+          "suite": "alvo distante",
+          "length": 256,
+          "distance": 252,
+          "diversity": null,
+          "hits": 210,
+          "n": 256,
+          "nll": 0.6138940062373877,
+          "payload_bytes": 262144
+        },
+        {
+          "suite": "interferência",
+          "length": 128,
+          "distance": 96,
+          "diversity": 2,
+          "hits": 252,
+          "n": 256,
+          "nll": 0.0532549237832427,
+          "payload_bytes": 131072
+        },
+        {
+          "suite": "interferência",
+          "length": 128,
+          "distance": 96,
+          "diversity": 8,
+          "hits": 256,
+          "n": 256,
+          "nll": 0.01871299499180168,
+          "payload_bytes": 131072
+        },
+        {
+          "suite": "interferência",
+          "length": 128,
+          "distance": 96,
+          "diversity": 24,
+          "hits": 253,
+          "n": 256,
+          "nll": 0.052280078758485615,
+          "payload_bytes": 131072
+        }
+      ]
+    },
+    {
+      "mode": "mha",
+      "seed": 23,
+      "params": 35296,
+      "train_loss": [
+        [
+          1,
+          2.153440237045288
+        ],
+        [
+          100,
+          1.8977032899856567
+        ],
+        [
+          200,
+          0.24594824016094208
+        ],
+        [
+          300,
+          0.0694892406463623
+        ],
+        [
+          400,
+          0.008818856440484524
+        ],
+        [
+          500,
+          0.008417479693889618
+        ],
+        [
+          600,
+          0.0016178027726709843
+        ]
+      ],
+      "stream_max_abs": 1.430511474609375e-05,
+      "evaluation": [
+        {
+          "suite": "distância fixa",
+          "length": 16,
+          "distance": 8,
+          "diversity": null,
+          "hits": 255,
+          "n": 256,
+          "nll": 0.007972896753926761,
+          "payload_bytes": 16384
+        },
+        {
+          "suite": "alvo distante",
+          "length": 16,
+          "distance": 12,
+          "diversity": null,
+          "hits": 255,
+          "n": 256,
+          "nll": 0.010950012438115664,
+          "payload_bytes": 16384
+        },
+        {
+          "suite": "distância fixa",
+          "length": 32,
+          "distance": 8,
+          "diversity": null,
+          "hits": 255,
+          "n": 256,
+          "nll": 0.00800796877592802,
+          "payload_bytes": 32768
+        },
+        {
+          "suite": "alvo distante",
+          "length": 32,
+          "distance": 28,
+          "diversity": null,
+          "hits": 256,
+          "n": 256,
+          "nll": 0.0027032734360545874,
+          "payload_bytes": 32768
+        },
+        {
+          "suite": "distância fixa",
+          "length": 64,
+          "distance": 8,
+          "diversity": null,
+          "hits": 255,
+          "n": 256,
+          "nll": 0.011490033662994392,
+          "payload_bytes": 65536
+        },
+        {
+          "suite": "alvo distante",
+          "length": 64,
+          "distance": 60,
+          "diversity": null,
+          "hits": 256,
+          "n": 256,
+          "nll": 0.0019069815025432035,
+          "payload_bytes": 65536
+        },
+        {
+          "suite": "distância fixa",
+          "length": 128,
+          "distance": 8,
+          "diversity": null,
+          "hits": 253,
+          "n": 256,
+          "nll": 0.035528023523511365,
+          "payload_bytes": 131072
+        },
+        {
+          "suite": "alvo distante",
+          "length": 128,
+          "distance": 124,
+          "diversity": null,
+          "hits": 256,
+          "n": 256,
+          "nll": 0.0021690087160095572,
+          "payload_bytes": 131072
+        },
+        {
+          "suite": "distância fixa",
+          "length": 256,
+          "distance": 8,
+          "diversity": null,
+          "hits": 242,
+          "n": 256,
+          "nll": 0.23006945522502065,
+          "payload_bytes": 262144
+        },
+        {
+          "suite": "alvo distante",
+          "length": 256,
+          "distance": 252,
+          "diversity": null,
+          "hits": 248,
+          "n": 256,
+          "nll": 0.11407294473610818,
+          "payload_bytes": 262144
+        },
+        {
+          "suite": "interferência",
+          "length": 128,
+          "distance": 96,
+          "diversity": 2,
+          "hits": 256,
+          "n": 256,
+          "nll": 0.002434165609884076,
+          "payload_bytes": 131072
+        },
+        {
+          "suite": "interferência",
+          "length": 128,
+          "distance": 96,
+          "diversity": 8,
+          "hits": 256,
+          "n": 256,
+          "nll": 0.001922903029480949,
+          "payload_bytes": 131072
+        },
+        {
+          "suite": "interferência",
+          "length": 128,
+          "distance": 96,
+          "diversity": 24,
+          "hits": 256,
+          "n": 256,
+          "nll": 0.001900471281260252,
+          "payload_bytes": 131072
+        }
+      ]
+    },
+    {
+      "mode": "delta",
+      "seed": 7,
+      "params": 36352,
+      "train_loss": [
+        [
+          1,
+          2.3655102252960205
+        ],
+        [
+          100,
+          1.981626033782959
+        ],
+        [
+          200,
+          1.5968738794326782
+        ],
+        [
+          300,
+          1.3335375785827637
+        ],
+        [
+          400,
+          1.170838475227356
+        ],
+        [
+          500,
+          0.997324526309967
+        ],
+        [
+          600,
+          1.2092667818069458
+        ]
+      ],
+      "stream_max_abs": 1.430511474609375e-06,
+      "evaluation": [
+        {
+          "suite": "distância fixa",
+          "length": 16,
+          "distance": 8,
+          "diversity": null,
+          "hits": 225,
+          "n": 256,
+          "nll": 0.46791064366698265,
+          "payload_bytes": 4096
+        },
+        {
+          "suite": "alvo distante",
+          "length": 16,
+          "distance": 12,
+          "diversity": null,
+          "hits": 220,
+          "n": 256,
+          "nll": 0.49102479591965675,
+          "payload_bytes": 4096
+        },
+        {
+          "suite": "distância fixa",
+          "length": 32,
+          "distance": 8,
+          "diversity": null,
+          "hits": 192,
+          "n": 256,
+          "nll": 0.8491165861487389,
+          "payload_bytes": 4096
+        },
+        {
+          "suite": "alvo distante",
+          "length": 32,
+          "distance": 28,
+          "diversity": null,
+          "hits": 145,
+          "n": 256,
+          "nll": 1.3002561926841736,
+          "payload_bytes": 4096
+        },
+        {
+          "suite": "distância fixa",
+          "length": 64,
+          "distance": 8,
+          "diversity": null,
+          "hits": 148,
+          "n": 256,
+          "nll": 1.152507022023201,
+          "payload_bytes": 4096
+        },
+        {
+          "suite": "alvo distante",
+          "length": 64,
+          "distance": 60,
+          "diversity": null,
+          "hits": 77,
+          "n": 256,
+          "nll": 2.2383265644311905,
+          "payload_bytes": 4096
+        },
+        {
+          "suite": "distância fixa",
+          "length": 128,
+          "distance": 8,
+          "diversity": null,
+          "hits": 138,
+          "n": 256,
+          "nll": 1.3449093028903008,
+          "payload_bytes": 4096
+        },
+        {
+          "suite": "alvo distante",
+          "length": 128,
+          "distance": 124,
+          "diversity": null,
+          "hits": 56,
+          "n": 256,
+          "nll": 2.9048860669136047,
+          "payload_bytes": 4096
+        },
+        {
+          "suite": "distância fixa",
+          "length": 256,
+          "distance": 8,
+          "diversity": null,
+          "hits": 138,
+          "n": 256,
+          "nll": 1.4051969945430756,
+          "payload_bytes": 4096
+        },
+        {
+          "suite": "alvo distante",
+          "length": 256,
+          "distance": 252,
+          "diversity": null,
+          "hits": 31,
+          "n": 256,
+          "nll": 3.3176205158233643,
+          "payload_bytes": 4096
+        },
+        {
+          "suite": "interferência",
+          "length": 128,
+          "distance": 96,
+          "diversity": 2,
+          "hits": 115,
+          "n": 256,
+          "nll": 1.8397093266248703,
+          "payload_bytes": 4096
+        },
+        {
+          "suite": "interferência",
+          "length": 128,
+          "distance": 96,
+          "diversity": 8,
+          "hits": 72,
+          "n": 256,
+          "nll": 2.4889126420021057,
+          "payload_bytes": 4096
+        },
+        {
+          "suite": "interferência",
+          "length": 128,
+          "distance": 96,
+          "diversity": 24,
+          "hits": 53,
+          "n": 256,
+          "nll": 2.8292775452136993,
+          "payload_bytes": 4096
+        }
+      ]
+    },
+    {
+      "mode": "delta",
+      "seed": 13,
+      "params": 36352,
+      "train_loss": [
+        [
+          1,
+          2.1740171909332275
+        ],
+        [
+          100,
+          2.0454370975494385
+        ],
+        [
+          200,
+          1.6019015312194824
+        ],
+        [
+          300,
+          1.2463921308517456
+        ],
+        [
+          400,
+          1.3360456228256226
+        ],
+        [
+          500,
+          1.068074107170105
+        ],
+        [
+          600,
+          1.3318099975585938
+        ]
+      ],
+      "stream_max_abs": 9.611248970031738e-07,
+      "evaluation": [
+        {
+          "suite": "distância fixa",
+          "length": 16,
+          "distance": 8,
+          "diversity": null,
+          "hits": 229,
+          "n": 256,
+          "nll": 0.3667927887290716,
+          "payload_bytes": 4096
+        },
+        {
+          "suite": "alvo distante",
+          "length": 16,
+          "distance": 12,
+          "diversity": null,
+          "hits": 226,
+          "n": 256,
+          "nll": 0.38971357606351376,
+          "payload_bytes": 4096
+        },
+        {
+          "suite": "distância fixa",
+          "length": 32,
+          "distance": 8,
+          "diversity": null,
+          "hits": 187,
+          "n": 256,
+          "nll": 0.754286453127861,
+          "payload_bytes": 4096
+        },
+        {
+          "suite": "alvo distante",
+          "length": 32,
+          "distance": 28,
+          "diversity": null,
+          "hits": 156,
+          "n": 256,
+          "nll": 1.0701255798339844,
+          "payload_bytes": 4096
+        },
+        {
+          "suite": "distância fixa",
+          "length": 64,
+          "distance": 8,
+          "diversity": null,
+          "hits": 154,
+          "n": 256,
+          "nll": 1.1428448483347893,
+          "payload_bytes": 4096
+        },
+        {
+          "suite": "alvo distante",
+          "length": 64,
+          "distance": 60,
+          "diversity": null,
+          "hits": 92,
+          "n": 256,
+          "nll": 1.8681471645832062,
+          "payload_bytes": 4096
+        },
+        {
+          "suite": "distância fixa",
+          "length": 128,
+          "distance": 8,
+          "diversity": null,
+          "hits": 128,
+          "n": 256,
+          "nll": 1.4013479202985764,
+          "payload_bytes": 4096
+        },
+        {
+          "suite": "alvo distante",
+          "length": 128,
+          "distance": 124,
+          "diversity": null,
+          "hits": 58,
+          "n": 256,
+          "nll": 2.4867625683546066,
+          "payload_bytes": 4096
+        },
+        {
+          "suite": "distância fixa",
+          "length": 256,
+          "distance": 8,
+          "diversity": null,
+          "hits": 122,
+          "n": 256,
+          "nll": 1.5290422588586807,
+          "payload_bytes": 4096
+        },
+        {
+          "suite": "alvo distante",
+          "length": 256,
+          "distance": 252,
+          "diversity": null,
+          "hits": 42,
+          "n": 256,
+          "nll": 2.968447118997574,
+          "payload_bytes": 4096
+        },
+        {
+          "suite": "interferência",
+          "length": 128,
+          "distance": 96,
+          "diversity": 2,
+          "hits": 120,
+          "n": 256,
+          "nll": 1.6234841346740723,
+          "payload_bytes": 4096
+        },
+        {
+          "suite": "interferência",
+          "length": 128,
+          "distance": 96,
+          "diversity": 8,
+          "hits": 84,
+          "n": 256,
+          "nll": 2.1647468209266663,
+          "payload_bytes": 4096
+        },
+        {
+          "suite": "interferência",
+          "length": 128,
+          "distance": 96,
+          "diversity": 24,
+          "hits": 64,
+          "n": 256,
+          "nll": 2.479363262653351,
+          "payload_bytes": 4096
+        }
+      ]
+    },
+    {
+      "mode": "delta",
+      "seed": 23,
+      "params": 36352,
+      "train_loss": [
+        [
+          1,
+          2.133277654647827
+        ],
+        [
+          100,
+          2.034471035003662
+        ],
+        [
+          200,
+          1.783389687538147
+        ],
+        [
+          300,
+          1.577994465827942
+        ],
+        [
+          400,
+          1.1749836206436157
+        ],
+        [
+          500,
+          1.4462980031967163
+        ],
+        [
+          600,
+          1.0404309034347534
+        ]
+      ],
+      "stream_max_abs": 1.1920928955078125e-06,
+      "evaluation": [
+        {
+          "suite": "distância fixa",
+          "length": 16,
+          "distance": 8,
+          "diversity": null,
+          "hits": 218,
+          "n": 256,
+          "nll": 0.530429370701313,
+          "payload_bytes": 4096
+        },
+        {
+          "suite": "alvo distante",
+          "length": 16,
+          "distance": 12,
+          "diversity": null,
+          "hits": 216,
+          "n": 256,
+          "nll": 0.566971804946661,
+          "payload_bytes": 4096
+        },
+        {
+          "suite": "distância fixa",
+          "length": 32,
+          "distance": 8,
+          "diversity": null,
+          "hits": 174,
+          "n": 256,
+          "nll": 0.941441684961319,
+          "payload_bytes": 4096
+        },
+        {
+          "suite": "alvo distante",
+          "length": 32,
+          "distance": 28,
+          "diversity": null,
+          "hits": 133,
+          "n": 256,
+          "nll": 1.3183443993330002,
+          "payload_bytes": 4096
+        },
+        {
+          "suite": "distância fixa",
+          "length": 64,
+          "distance": 8,
+          "diversity": null,
+          "hits": 141,
+          "n": 256,
+          "nll": 1.295980542898178,
+          "payload_bytes": 4096
+        },
+        {
+          "suite": "alvo distante",
+          "length": 64,
+          "distance": 60,
+          "diversity": null,
+          "hits": 70,
+          "n": 256,
+          "nll": 2.443481355905533,
+          "payload_bytes": 4096
+        },
+        {
+          "suite": "distância fixa",
+          "length": 128,
+          "distance": 8,
+          "diversity": null,
+          "hits": 124,
+          "n": 256,
+          "nll": 1.514596864581108,
+          "payload_bytes": 4096
+        },
+        {
+          "suite": "alvo distante",
+          "length": 128,
+          "distance": 124,
+          "diversity": null,
+          "hits": 33,
+          "n": 256,
+          "nll": 2.9584797024726868,
+          "payload_bytes": 4096
+        },
+        {
+          "suite": "distância fixa",
+          "length": 256,
+          "distance": 8,
+          "diversity": null,
+          "hits": 127,
+          "n": 256,
+          "nll": 1.5598522871732712,
+          "payload_bytes": 4096
+        },
+        {
+          "suite": "alvo distante",
+          "length": 256,
+          "distance": 252,
+          "diversity": null,
+          "hits": 35,
+          "n": 256,
+          "nll": 3.2549522817134857,
+          "payload_bytes": 4096
+        },
+        {
+          "suite": "interferência",
+          "length": 128,
+          "distance": 96,
+          "diversity": 2,
+          "hits": 101,
+          "n": 256,
+          "nll": 1.8522029519081116,
+          "payload_bytes": 4096
+        },
+        {
+          "suite": "interferência",
+          "length": 128,
+          "distance": 96,
+          "diversity": 8,
+          "hits": 69,
+          "n": 256,
+          "nll": 2.4067097902297974,
+          "payload_bytes": 4096
+        },
+        {
+          "suite": "interferência",
+          "length": 128,
+          "distance": 96,
+          "diversity": 24,
+          "hits": 47,
+          "n": 256,
+          "nll": 2.7339086532592773,
+          "payload_bytes": 4096
+        }
+      ]
+    },
+    {
+      "mode": "hybrid",
+      "seed": 7,
+      "params": 36088,
+      "train_loss": [
+        [
+          1,
+          2.3678064346313477
+        ],
+        [
+          100,
+          1.9571253061294556
+        ],
+        [
+          200,
+          0.6073954701423645
+        ],
+        [
+          300,
+          0.11001963168382645
+        ],
+        [
+          400,
+          0.008265824057161808
+        ],
+        [
+          500,
+          0.004370377864688635
+        ],
+        [
+          600,
+          0.0021774605847895145
+        ]
+      ],
+      "stream_max_abs": 6.67572021484375e-06,
+      "evaluation": [
+        {
+          "suite": "distância fixa",
+          "length": 16,
+          "distance": 8,
+          "diversity": null,
+          "hits": 256,
+          "n": 256,
+          "nll": 0.0030263409862527624,
+          "payload_bytes": 7168
+        },
+        {
+          "suite": "alvo distante",
+          "length": 16,
+          "distance": 12,
+          "diversity": null,
+          "hits": 256,
+          "n": 256,
+          "nll": 0.004218892310746014,
+          "payload_bytes": 7168
+        },
+        {
+          "suite": "distância fixa",
+          "length": 32,
+          "distance": 8,
+          "diversity": null,
+          "hits": 256,
+          "n": 256,
+          "nll": 0.003271953173680231,
+          "payload_bytes": 11264
+        },
+        {
+          "suite": "alvo distante",
+          "length": 32,
+          "distance": 28,
+          "diversity": null,
+          "hits": 256,
+          "n": 256,
+          "nll": 0.0027574118139455095,
+          "payload_bytes": 11264
+        },
+        {
+          "suite": "distância fixa",
+          "length": 64,
+          "distance": 8,
+          "diversity": null,
+          "hits": 255,
+          "n": 256,
+          "nll": 0.01140902953920886,
+          "payload_bytes": 19456
+        },
+        {
+          "suite": "alvo distante",
+          "length": 64,
+          "distance": 60,
+          "diversity": null,
+          "hits": 256,
+          "n": 256,
+          "nll": 0.0018894331151386723,
+          "payload_bytes": 19456
+        },
+        {
+          "suite": "distância fixa",
+          "length": 128,
+          "distance": 8,
+          "diversity": null,
+          "hits": 254,
+          "n": 256,
+          "nll": 0.03195978153962642,
+          "payload_bytes": 35840
+        },
+        {
+          "suite": "alvo distante",
+          "length": 128,
+          "distance": 124,
+          "diversity": null,
+          "hits": 256,
+          "n": 256,
+          "nll": 0.0018416600651107728,
+          "payload_bytes": 35840
+        },
+        {
+          "suite": "distância fixa",
+          "length": 256,
+          "distance": 8,
+          "diversity": null,
+          "hits": 250,
+          "n": 256,
+          "nll": 0.1132478957879357,
+          "payload_bytes": 68608
+        },
+        {
+          "suite": "alvo distante",
+          "length": 256,
+          "distance": 252,
+          "diversity": null,
+          "hits": 250,
+          "n": 256,
+          "nll": 0.07920982950599864,
+          "payload_bytes": 68608
+        },
+        {
+          "suite": "interferência",
+          "length": 128,
+          "distance": 96,
+          "diversity": 2,
+          "hits": 255,
+          "n": 256,
+          "nll": 0.007459724307409488,
+          "payload_bytes": 35840
+        },
+        {
+          "suite": "interferência",
+          "length": 128,
+          "distance": 96,
+          "diversity": 8,
+          "hits": 256,
+          "n": 256,
+          "nll": 0.0019880718464264646,
+          "payload_bytes": 35840
+        },
+        {
+          "suite": "interferência",
+          "length": 128,
+          "distance": 96,
+          "diversity": 24,
+          "hits": 256,
+          "n": 256,
+          "nll": 0.0019729296473087743,
+          "payload_bytes": 35840
+        }
+      ]
+    },
+    {
+      "mode": "hybrid",
+      "seed": 13,
+      "params": 36088,
+      "train_loss": [
+        [
+          1,
+          2.181567907333374
+        ],
+        [
+          100,
+          2.017310380935669
+        ],
+        [
+          200,
+          1.0474827289581299
+        ],
+        [
+          300,
+          0.02506648562848568
+        ],
+        [
+          400,
+          0.006447447929531336
+        ],
+        [
+          500,
+          0.0024012934882193804
+        ],
+        [
+          600,
+          0.0022739528212696314
+        ]
+      ],
+      "stream_max_abs": 4.0531158447265625e-06,
+      "evaluation": [
+        {
+          "suite": "distância fixa",
+          "length": 16,
+          "distance": 8,
+          "diversity": null,
+          "hits": 256,
+          "n": 256,
+          "nll": 0.002391054469626397,
+          "payload_bytes": 7168
+        },
+        {
+          "suite": "alvo distante",
+          "length": 16,
+          "distance": 12,
+          "diversity": null,
+          "hits": 255,
+          "n": 256,
+          "nll": 0.009527169866487384,
+          "payload_bytes": 7168
+        },
+        {
+          "suite": "distância fixa",
+          "length": 32,
+          "distance": 8,
+          "diversity": null,
+          "hits": 256,
+          "n": 256,
+          "nll": 0.004743791912915185,
+          "payload_bytes": 11264
+        },
+        {
+          "suite": "alvo distante",
+          "length": 32,
+          "distance": 28,
+          "diversity": null,
+          "hits": 256,
+          "n": 256,
+          "nll": 0.0021013777586631477,
+          "payload_bytes": 11264
+        },
+        {
+          "suite": "distância fixa",
+          "length": 64,
+          "distance": 8,
+          "diversity": null,
+          "hits": 256,
+          "n": 256,
+          "nll": 0.003152682664222084,
+          "payload_bytes": 19456
+        },
+        {
+          "suite": "alvo distante",
+          "length": 64,
+          "distance": 60,
+          "diversity": null,
+          "hits": 256,
+          "n": 256,
+          "nll": 0.0017053125047823414,
+          "payload_bytes": 19456
+        },
+        {
+          "suite": "distância fixa",
+          "length": 128,
+          "distance": 8,
+          "diversity": null,
+          "hits": 255,
+          "n": 256,
+          "nll": 0.007779027248034254,
+          "payload_bytes": 35840
+        },
+        {
+          "suite": "alvo distante",
+          "length": 128,
+          "distance": 124,
+          "diversity": null,
+          "hits": 256,
+          "n": 256,
+          "nll": 0.0018201693892478943,
+          "payload_bytes": 35840
+        },
+        {
+          "suite": "distância fixa",
+          "length": 256,
+          "distance": 8,
+          "diversity": null,
+          "hits": 254,
+          "n": 256,
+          "nll": 0.022205312736332417,
+          "payload_bytes": 68608
+        },
+        {
+          "suite": "alvo distante",
+          "length": 256,
+          "distance": 252,
+          "diversity": null,
+          "hits": 253,
+          "n": 256,
+          "nll": 0.04905081226024777,
+          "payload_bytes": 68608
+        },
+        {
+          "suite": "interferência",
+          "length": 128,
+          "distance": 96,
+          "diversity": 2,
+          "hits": 256,
+          "n": 256,
+          "nll": 0.001987234762054868,
+          "payload_bytes": 35840
+        },
+        {
+          "suite": "interferência",
+          "length": 128,
+          "distance": 96,
+          "diversity": 8,
+          "hits": 256,
+          "n": 256,
+          "nll": 0.0016903937357710674,
+          "payload_bytes": 35840
+        },
+        {
+          "suite": "interferência",
+          "length": 128,
+          "distance": 96,
+          "diversity": 24,
+          "hits": 256,
+          "n": 256,
+          "nll": 0.0017765037482604384,
+          "payload_bytes": 35840
+        }
+      ]
+    },
+    {
+      "mode": "hybrid",
+      "seed": 23,
+      "params": 36088,
+      "train_loss": [
+        [
+          1,
+          2.125154733657837
+        ],
+        [
+          100,
+          1.9256035089492798
+        ],
+        [
+          200,
+          0.44674232602119446
+        ],
+        [
+          300,
+          0.012315257452428341
+        ],
+        [
+          400,
+          0.008162650279700756
+        ],
+        [
+          500,
+          0.003276933915913105
+        ],
+        [
+          600,
+          0.001881806063465774
+        ]
+      ],
+      "stream_max_abs": 1.6689300537109375e-05,
+      "evaluation": [
+        {
+          "suite": "distância fixa",
+          "length": 16,
+          "distance": 8,
+          "diversity": null,
+          "hits": 256,
+          "n": 256,
+          "nll": 0.001921185219543986,
+          "payload_bytes": 7168
+        },
+        {
+          "suite": "alvo distante",
+          "length": 16,
+          "distance": 12,
+          "diversity": null,
+          "hits": 256,
+          "n": 256,
+          "nll": 0.0019086686806986108,
+          "payload_bytes": 7168
+        },
+        {
+          "suite": "distância fixa",
+          "length": 32,
+          "distance": 8,
+          "diversity": null,
+          "hits": 256,
+          "n": 256,
+          "nll": 0.0020531834743451327,
+          "payload_bytes": 11264
+        },
+        {
+          "suite": "alvo distante",
+          "length": 32,
+          "distance": 28,
+          "diversity": null,
+          "hits": 256,
+          "n": 256,
+          "nll": 0.0028256390505703166,
+          "payload_bytes": 11264
+        },
+        {
+          "suite": "distância fixa",
+          "length": 64,
+          "distance": 8,
+          "diversity": null,
+          "hits": 256,
+          "n": 256,
+          "nll": 0.0023248454672284424,
+          "payload_bytes": 19456
+        },
+        {
+          "suite": "alvo distante",
+          "length": 64,
+          "distance": 60,
+          "diversity": null,
+          "hits": 256,
+          "n": 256,
+          "nll": 0.001701774774119258,
+          "payload_bytes": 19456
+        },
+        {
+          "suite": "distância fixa",
+          "length": 128,
+          "distance": 8,
+          "diversity": null,
+          "hits": 256,
+          "n": 256,
+          "nll": 0.0032492819882463664,
+          "payload_bytes": 35840
+        },
+        {
+          "suite": "alvo distante",
+          "length": 128,
+          "distance": 124,
+          "diversity": null,
+          "hits": 256,
+          "n": 256,
+          "nll": 0.0019236672524129972,
+          "payload_bytes": 35840
+        },
+        {
+          "suite": "distância fixa",
+          "length": 256,
+          "distance": 8,
+          "diversity": null,
+          "hits": 256,
+          "n": 256,
+          "nll": 0.0047512461023870856,
+          "payload_bytes": 68608
+        },
+        {
+          "suite": "alvo distante",
+          "length": 256,
+          "distance": 252,
+          "diversity": null,
+          "hits": 255,
+          "n": 256,
+          "nll": 0.01801881962455809,
+          "payload_bytes": 68608
+        },
+        {
+          "suite": "interferência",
+          "length": 128,
+          "distance": 96,
+          "diversity": 2,
+          "hits": 256,
+          "n": 256,
+          "nll": 0.0017922302795341238,
+          "payload_bytes": 35840
+        },
+        {
+          "suite": "interferência",
+          "length": 128,
+          "distance": 96,
+          "diversity": 8,
+          "hits": 256,
+          "n": 256,
+          "nll": 0.0017996958340518177,
+          "payload_bytes": 35840
+        },
+        {
+          "suite": "interferência",
+          "length": 128,
+          "distance": 96,
+          "diversity": 24,
+          "hits": 256,
+          "n": 256,
+          "nll": 0.0019664015708258376,
+          "payload_bytes": 35840
+        }
+      ]
+    }
+  ]
+}

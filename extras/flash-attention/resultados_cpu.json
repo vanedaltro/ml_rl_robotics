@@ -1,0 +1,174 @@
+{
+  "torch": "2.15.0+cpu",
+  "cuda_build": null,
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "device": "cpu",
+  "gpu": null,
+  "gpu_capability": null,
+  "dtype": "torch.float32",
+  "batch": 1,
+  "heads": 4,
+  "head_dim": 8,
+  "cpu_threads": 1,
+  "repeats": 25,
+  "warmup_per_mode": 5,
+  "seed": 42,
+  "rtol": 0.0001,
+  "atol": 3e-06,
+  "flash_executed": false,
+  "rows": [
+    {
+      "tokens": 64,
+      "mode": "dense",
+      "max_logit_abs_error_vs_math": 4.76837158203125e-07,
+      "max_attention_abs_error_vs_math": 1.1920928955078125e-07,
+      "max_dense_abs_error_vs_original": 0.0,
+      "attention": {
+        "p50_ms": 0.066829,
+        "p95_ms": 0.102892,
+        "peak_extra_allocated_bytes": null
+      },
+      "prefill": {
+        "p50_ms": 0.208692,
+        "p95_ms": 0.383039,
+        "peak_extra_allocated_bytes": null
+      }
+    },
+    {
+      "tokens": 64,
+      "mode": "math",
+      "max_logit_abs_error_vs_math": 0.0,
+      "max_attention_abs_error_vs_math": 0.0,
+      "max_dense_abs_error_vs_original": 0.0,
+      "attention": {
+        "p50_ms": 0.129598,
+        "p95_ms": 0.168964,
+        "peak_extra_allocated_bytes": null
+      },
+      "prefill": {
+        "p50_ms": 0.319132,
+        "p95_ms": 0.47443,
+        "peak_extra_allocated_bytes": null
+      }
+    },
+    {
+      "tokens": 64,
+      "mode": "online",
+      "max_logit_abs_error_vs_math": 4.76837158203125e-07,
+      "max_attention_abs_error_vs_math": 1.7881393432617188e-07,
+      "max_dense_abs_error_vs_original": 0.0,
+      "attention": {
+        "p50_ms": 0.140689,
+        "p95_ms": 0.325886,
+        "peak_extra_allocated_bytes": null
+      },
+      "prefill": {
+        "p50_ms": 0.314963,
+        "p95_ms": 0.46885,
+        "peak_extra_allocated_bytes": null
+      }
+    },
+    {
+      "tokens": 256,
+      "mode": "dense",
+      "max_logit_abs_error_vs_math": 3.5762786865234375e-07,
+      "max_attention_abs_error_vs_math": 1.1920928955078125e-07,
+      "max_dense_abs_error_vs_original": 0.0,
+      "attention": {
+        "p50_ms": 1.884065,
+        "p95_ms": 2.248502,
+        "peak_extra_allocated_bytes": null
+      },
+      "prefill": {
+        "p50_ms": 2.311333,
+        "p95_ms": 2.614469,
+        "peak_extra_allocated_bytes": null
+      }
+    },
+    {
+      "tokens": 256,
+      "mode": "math",
+      "max_logit_abs_error_vs_math": 0.0,
+      "max_attention_abs_error_vs_math": 0.0,
+      "max_dense_abs_error_vs_original": 0.0,
+      "attention": {
+        "p50_ms": 1.852066,
+        "p95_ms": 2.180936,
+        "peak_extra_allocated_bytes": null
+      },
+      "prefill": {
+        "p50_ms": 2.281003,
+        "p95_ms": 3.313033,
+        "peak_extra_allocated_bytes": null
+      }
+    },
+    {
+      "tokens": 256,
+      "mode": "online",
+      "max_logit_abs_error_vs_math": 5.960464477539062e-07,
+      "max_attention_abs_error_vs_math": 1.7881393432617188e-07,
+      "max_dense_abs_error_vs_original": 0.0,
+      "attention": {
+        "p50_ms": 1.133151,
+        "p95_ms": 1.331655,
+        "peak_extra_allocated_bytes": null
+      },
+      "prefill": {
+        "p50_ms": 1.491457,
+        "p95_ms": 1.897562,
+        "peak_extra_allocated_bytes": null
+      }
+    },
+    {
+      "tokens": 1024,
+      "mode": "dense",
+      "max_logit_abs_error_vs_math": 4.76837158203125e-07,
+      "max_attention_abs_error_vs_math": 1.1920928955078125e-07,
+      "max_dense_abs_error_vs_original": 0.0,
+      "attention": {
+        "p50_ms": 27.797188,
+        "p95_ms": 28.931231,
+        "peak_extra_allocated_bytes": null
+      },
+      "prefill": {
+        "p50_ms": 28.386772,
+        "p95_ms": 30.170211,
+        "peak_extra_allocated_bytes": null
+      }
+    },
+    {
+      "tokens": 1024,
+      "mode": "math",
+      "max_logit_abs_error_vs_math": 0.0,
+      "max_attention_abs_error_vs_math": 0.0,
+      "max_dense_abs_error_vs_original": 0.0,
+      "attention": {
+        "p50_ms": 28.563396,
+        "p95_ms": 36.965541,
+        "peak_extra_allocated_bytes": null
+      },
+      "prefill": {
+        "p50_ms": 29.969091,
+        "p95_ms": 38.585942,
+        "peak_extra_allocated_bytes": null
+      }
+    },
+    {
+      "tokens": 1024,
+      "mode": "online",
+      "max_logit_abs_error_vs_math": 4.76837158203125e-07,
+      "max_attention_abs_error_vs_math": 1.9371509552001953e-07,
+      "max_dense_abs_error_vs_original": 0.0,
+      "attention": {
+        "p50_ms": 13.748223,
+        "p95_ms": 16.329348,
+        "peak_extra_allocated_bytes": null
+      },
+      "prefill": {
+        "p50_ms": 14.462553,
+        "p95_ms": 17.723973,
+        "peak_extra_allocated_bytes": null
+      }
+    }
+  ]
+}

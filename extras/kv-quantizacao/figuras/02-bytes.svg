@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 790" width="1400" height="790">
+<rect x="0" y="0" width="1400" height="790" rx="0" fill="#0F172A" stroke="none" stroke-width="1"/>
+<text x="62" y="86.5" font-size="30" font-family="DejaVu Sans, sans-serif" font-weight="700" fill="#5EEAD4">2  /  ARMAZENAMENTO REAL DO CACHE</text>
+<text x="62" y="172.35" font-size="53" font-family="DejaVu Sans, sans-serif" font-weight="700" fill="#F8FAFC">O byte que desaparece e o byte que fica</text>
+<text x="65" y="295.35" font-size="33" font-family="DejaVu Sans, sans-serif" font-weight="700" fill="#F8FAFC">FP32</text>
+<rect x="315" y="255" width="730.0" height="63" rx="0" fill="#93C5FD" stroke="none" stroke-width="1"/>
+<text x="1063.0" y="290.8" font-size="24" font-family="DejaVu Sans, sans-serif" font-weight="700" fill="#F8FAFC">32 KiB  ·  referência</text>
+<text x="65" y="405.35" font-size="33" font-family="DejaVu Sans, sans-serif" font-weight="700" fill="#F8FAFC">8 bits</text>
+<rect x="315" y="365" width="171.09375" height="63" rx="0" fill="#93C5FD" stroke="none" stroke-width="1"/>
+<rect x="486.09375" y="365" width="171.09375" height="63" rx="0" fill="#C4B5FD" stroke="none" stroke-width="1"/>
+<rect x="657.1875" y="365" width="45.625" height="63" rx="0" fill="#FBBF24" stroke="none" stroke-width="1"/>
+<text x="720.8125" y="400.8" font-size="24" font-family="DejaVu Sans, sans-serif" font-weight="700" fill="#F8FAFC">17 KiB  ·  −46,9%</text>
+<text x="65" y="515.35" font-size="33" font-family="DejaVu Sans, sans-serif" font-weight="700" fill="#F8FAFC">4 bits</text>
+<rect x="315" y="475" width="85.546875" height="63" rx="0" fill="#93C5FD" stroke="none" stroke-width="1"/>
+<rect x="400.546875" y="475" width="171.09375" height="63" rx="0" fill="#C4B5FD" stroke="none" stroke-width="1"/>
+<rect x="571.640625" y="475" width="45.625" height="63" rx="0" fill="#FBBF24" stroke="none" stroke-width="1"/>
+<text x="635.265625" y="510.8" font-size="24" font-family="DejaVu Sans, sans-serif" font-weight="700" fill="#F8FAFC">13.25 KiB  ·  −58,6%</text>
+<text x="65" y="625.35" font-size="33" font-family="DejaVu Sans, sans-serif" font-weight="700" fill="#F8FAFC">2 bits</text>
+<rect x="315" y="585" width="42.7734375" height="63" rx="0" fill="#93C5FD" stroke="none" stroke-width="1"/>
+<rect x="357.7734375" y="585" width="171.09375" height="63" rx="0" fill="#C4B5FD" stroke="none" stroke-width="1"/>
+<rect x="528.8671875" y="585" width="45.625" height="63" rx="0" fill="#FBBF24" stroke="none" stroke-width="1"/>
+<text x="592.4921875" y="620.8" font-size="24" font-family="DejaVu Sans, sans-serif" font-weight="700" fill="#F8FAFC">11.375 KiB  ·  −64,5%</text>
+<rect x="65" y="717" width="24" height="24" rx="0" fill="#93C5FD" stroke="none" stroke-width="1"/>
+<text x="100" y="734.7" font-size="26" font-family="DejaVu Sans, sans-serif" font-weight="400" fill="#CBD5E1">K/V (ou códigos)</text>
+<rect x="510" y="717" width="24" height="24" rx="0" fill="#C4B5FD" stroke="none" stroke-width="1"/>
+<text x="545" y="734.7" font-size="26" font-family="DejaVu Sans, sans-serif" font-weight="400" fill="#CBD5E1">mínimo + escala</text>
+<rect x="950" y="717" width="24" height="24" rx="0" fill="#FBBF24" stroke="none" stroke-width="1"/>
+<text x="985" y="734.7" font-size="26" font-family="DejaVu Sans, sans-serif" font-weight="400" fill="#CBD5E1">cauda FP32</text>
+</svg>

@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 790" width="1400" height="790">
+<rect x="0" y="0" width="1400" height="790" rx="0" fill="#0F172A" stroke="none" stroke-width="1"/>
+<text x="63" y="84.5" font-size="30" font-family="DejaVu Sans, sans-serif" font-weight="700" fill="#5EEAD4">3  /  MINI TRANSFORMER EM PYTORCH</text>
+<text x="63" y="169.4" font-size="52" font-family="DejaVu Sans, sans-serif" font-weight="700" fill="#F8FAFC">O fato distante sobreviveu à compressão?</text>
+<text x="63" y="227.55" font-size="29" font-family="DejaVu Sans, sans-serif" font-weight="400" fill="#CBD5E1">128 tokens  ·  mesmas entradas e pesos em cada comparação</text>
+<rect x="70" y="270" width="406" height="412" rx="18" fill="#1E293B" stroke="none" stroke-width="3"/>
+<text x="94" y="319.55" font-size="29" font-family="DejaVu Sans, sans-serif" font-weight="700" fill="#F8FAFC">Distância: 4</text>
+<text x="94" y="395.8" font-size="24" font-family="DejaVu Sans, sans-serif" font-weight="700" fill="#93C5FD">FP32</text>
+<rect x="177" y="380" width="171" height="24" rx="5" fill="#475569" stroke="none" stroke-width="1"/>
+<rect x="177" y="380" width="171.0" height="24" rx="5" fill="#93C5FD" stroke="none" stroke-width="1"/>
+<text x="360" y="395.8" font-size="24" font-family="DejaVu Sans, sans-serif" font-weight="700" fill="#F8FAFC">100,0%</text>
+<text x="94" y="465.8" font-size="24" font-family="DejaVu Sans, sans-serif" font-weight="700" fill="#5EEAD4">8B</text>
+<rect x="177" y="450" width="171" height="24" rx="5" fill="#475569" stroke="none" stroke-width="1"/>
+<rect x="177" y="450" width="171.0" height="24" rx="5" fill="#5EEAD4" stroke="none" stroke-width="1"/>
+<text x="360" y="465.8" font-size="24" font-family="DejaVu Sans, sans-serif" font-weight="700" fill="#F8FAFC">100,0%</text>
+<text x="94" y="535.8" font-size="24" font-family="DejaVu Sans, sans-serif" font-weight="700" fill="#C4B5FD">4B</text>
+<rect x="177" y="520" width="171" height="24" rx="5" fill="#475569" stroke="none" stroke-width="1"/>
+<rect x="177" y="520" width="171.0" height="24" rx="5" fill="#C4B5FD" stroke="none" stroke-width="1"/>
+<text x="360" y="535.8" font-size="24" font-family="DejaVu Sans, sans-serif" font-weight="700" fill="#F8FAFC">100,0%</text>
+<text x="94" y="605.8" font-size="24" font-family="DejaVu Sans, sans-serif" font-weight="700" fill="#FBBF24">2B</text>
+<rect x="177" y="590" width="171" height="24" rx="5" fill="#475569" stroke="none" stroke-width="1"/>
+<rect x="177" y="590" width="171.0" height="24" rx="5" fill="#FBBF24" stroke="none" stroke-width="1"/>
+<text x="360" y="605.8" font-size="24" font-family="DejaVu Sans, sans-serif" font-weight="700" fill="#F8FAFC">100,0%</text>
+<rect x="520" y="270" width="406" height="412" rx="18" fill="#1E293B" stroke="none" stroke-width="3"/>
+<text x="544" y="319.55" font-size="29" font-family="DejaVu Sans, sans-serif" font-weight="700" fill="#F8FAFC">Distância: 64</text>
+<text x="544" y="395.8" font-size="24" font-family="DejaVu Sans, sans-serif" font-weight="700" fill="#93C5FD">FP32</text>
+<rect x="627" y="380" width="171" height="24" rx="5" fill="#475569" stroke="none" stroke-width="1"/>
+<rect x="627" y="380" width="171.0" height="24" rx="5" fill="#93C5FD" stroke="none" stroke-width="1"/>
+<text x="810" y="395.8" font-size="24" font-family="DejaVu Sans, sans-serif" font-weight="700" fill="#F8FAFC">100,0%</text>
+<text x="544" y="465.8" font-size="24" font-family="DejaVu Sans, sans-serif" font-weight="700" fill="#5EEAD4">8B</text>
+<rect x="627" y="450" width="171" height="24" rx="5" fill="#475569" stroke="none" stroke-width="1"/>
+<rect x="627" y="450" width="171.0" height="24" rx="5" fill="#5EEAD4" stroke="none" stroke-width="1"/>
+<text x="810" y="465.8" font-size="24" font-family="DejaVu Sans, sans-serif" font-weight="700" fill="#F8FAFC">100,0%</text>
+<text x="544" y="535.8" font-size="24" font-family="DejaVu Sans, sans-serif" font-weight="700" fill="#C4B5FD">4B</text>
+<rect x="627" y="520" width="171" height="24" rx="5" fill="#475569" stroke="none" stroke-width="1"/>
+<rect x="627" y="520" width="171.0" height="24" rx="5" fill="#C4B5FD" stroke="none" stroke-width="1"/>
+<text x="810" y="535.8" font-size="24" font-family="DejaVu Sans, sans-serif" font-weight="700" fill="#F8FAFC">100,0%</text>
+<text x="544" y="605.8" font-size="24" font-family="DejaVu Sans, sans-serif" font-weight="700" fill="#FBBF24">2B</text>
+<rect x="627" y="590" width="171" height="24" rx="5" fill="#475569" stroke="none" stroke-width="1"/>
+<rect x="627" y="590" width="171.0" height="24" rx="5" fill="#FBBF24" stroke="none" stroke-width="1"/>
+<text x="810" y="605.8" font-size="24" font-family="DejaVu Sans, sans-serif" font-weight="700" fill="#F8FAFC">100,0%</text>
+<rect x="970" y="270" width="406" height="412" rx="18" fill="#1E293B" stroke="none" stroke-width="3"/>
+<text x="994" y="319.55" font-size="29" font-family="DejaVu Sans, sans-serif" font-weight="700" fill="#F8FAFC">Distância: 124</text>
+<text x="994" y="395.8" font-size="24" font-family="DejaVu Sans, sans-serif" font-weight="700" fill="#93C5FD">FP32</text>
+<rect x="1077" y="380" width="171" height="24" rx="5" fill="#475569" stroke="none" stroke-width="1"/>
+<rect x="1077" y="380" width="171.0" height="24" rx="5" fill="#93C5FD" stroke="none" stroke-width="1"/>
+<text x="1260" y="395.8" font-size="24" font-family="DejaVu Sans, sans-serif" font-weight="700" fill="#F8FAFC">100,0%</text>
+<text x="994" y="465.8" font-size="24" font-family="DejaVu Sans, sans-serif" font-weight="700" fill="#5EEAD4">8B</text>
+<rect x="1077" y="450" width="171" height="24" rx="5" fill="#475569" stroke="none" stroke-width="1"/>
+<rect x="1077" y="450" width="171.0" height="24" rx="5" fill="#5EEAD4" stroke="none" stroke-width="1"/>
+<text x="1260" y="465.8" font-size="24" font-family="DejaVu Sans, sans-serif" font-weight="700" fill="#F8FAFC">100,0%</text>
+<text x="994" y="535.8" font-size="24" font-family="DejaVu Sans, sans-serif" font-weight="700" fill="#C4B5FD">4B</text>
+<rect x="1077" y="520" width="171" height="24" rx="5" fill="#475569" stroke="none" stroke-width="1"/>
+<rect x="1077" y="520" width="171.0" height="24" rx="5" fill="#C4B5FD" stroke="none" stroke-width="1"/>
+<text x="1260" y="535.8" font-size="24" font-family="DejaVu Sans, sans-serif" font-weight="700" fill="#F8FAFC">100,0%</text>
+<text x="994" y="605.8" font-size="24" font-family="DejaVu Sans, sans-serif" font-weight="700" fill="#FBBF24">2B</text>
+<rect x="1077" y="590" width="171" height="24" rx="5" fill="#475569" stroke="none" stroke-width="1"/>
+<rect x="1077" y="590" width="171.0" height="24" rx="5" fill="#FBBF24" stroke="none" stroke-width="1"/>
+<text x="1260" y="605.8" font-size="24" font-family="DejaVu Sans, sans-serif" font-weight="700" fill="#F8FAFC">100,0%</text>
+<text x="65" y="745.6" font-size="28" font-family="DejaVu Sans, sans-serif" font-weight="400" fill="#CBD5E1">3 sementes  ·  tarefa sintética de recuperar um valor</text>
+</svg>
